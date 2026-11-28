@@ -1,0 +1,7 @@
+{
+  "url": "https://api.kraken.com/0/public/Trades?pair=USDTUSD&since=1678727220000000000",
+  "retrieved_at_utc": "2026-11-26T16:40:29.833465+00:00",
+  "sha256": "281ba4b3de212d1fea96302e9facefb6addee3243cad99872bfa14678dee3678",
+  "role": "spot_check_only_not_full_month",
+  "path": "raw/kraken_spot_checks/USDTUSD_1678727220.json"
+}

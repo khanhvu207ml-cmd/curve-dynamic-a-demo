@@ -1,0 +1,18 @@
+{
+  "pair": "usdcusd",
+  "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679282340",
+  "request_window_start_utc": "2023-03-19T10:40:00Z",
+  "request_window_end_exclusive_utc": "2023-03-20T03:20:00Z",
+  "step_seconds": 60,
+  "requested_rows": 1000,
+  "response_rows": 1000,
+  "http_status": 200,
+  "http_headers": {
+    "Date": "Thu, 26 Nov 2026 16:36:07 GMT",
+    "Content-Type": "application/json"
+  },
+  "retrieved_at_utc": "2026-11-26T16:36:07.995325+00:00",
+  "path": "raw/bitstamp/usdcusd/1679222400_1679282400.json",
+  "sha256": "6812ec46eed189229e0b6326db3af8cd4dc874e4d55030e91067e7f4c326b851",
+  "bytes": 126397
+}

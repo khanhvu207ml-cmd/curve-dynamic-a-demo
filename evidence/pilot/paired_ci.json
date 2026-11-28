@@ -1,0 +1,35 @@
+{
+  "delta_y_usdt_hold_minus_restore": {
+    "n_pairs": 3,
+    "mean": 88349.53413166665,
+    "ci95_percentile": [
+      88096.30039899994,
+      88481.96139399998
+    ],
+    "bootstrap_seed": 20261126,
+    "bootstrap_repetitions": 10000,
+    "scope": "pilot diagnostic; conditional on one synthetic price path and selected model; not final inference"
+  },
+  "delta_Gmin_restore_minus_hold": {
+    "n_pairs": 3,
+    "mean": -0.009316567109996917,
+    "ci95_percentile": [
+      -0.009330177010500207,
+      -0.009309538209994805
+    ],
+    "bootstrap_seed": 20261126,
+    "bootstrap_repetitions": 10000,
+    "scope": "pilot diagnostic; conditional on one synthetic price path and selected model; not final inference"
+  },
+  "delta_GT_restore_minus_hold": {
+    "n_pairs": 3,
+    "mean": -0.008117093490025503,
+    "ci95_percentile": [
+      -0.008131431781949972,
+      -0.008109839471511004
+    ],
+    "bootstrap_seed": 20261126,
+    "bootstrap_repetitions": 10000,
+    "scope": "pilot diagnostic; conditional on one synthetic price path and selected model; not final inference"
+  }
+}

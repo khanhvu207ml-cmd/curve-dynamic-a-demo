@@ -1,0 +1,18 @@
+{
+  "main:bitstamp_mar2023:raw": {
+    "rq2_eligible_pairs": 30,
+    "rq2_no_eligible_fork_seeds": [],
+    "t_star_min": 6602,
+    "t_star_max": 6602,
+    "a_converged_in_window_seeds": 0,
+    "a_converged_tick_median": null
+  },
+  "quality:bitstamp_mar2023:causal_median3": {
+    "rq2_eligible_pairs": 30,
+    "rq2_no_eligible_fork_seeds": [],
+    "t_star_min": 6844,
+    "t_star_max": 6844,
+    "a_converged_in_window_seeds": 0,
+    "a_converged_tick_median": null
+  }
+}

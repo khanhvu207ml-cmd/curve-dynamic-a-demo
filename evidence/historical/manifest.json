@@ -1,0 +1,25 @@
+{
+  "evaluation_id": "historical_bitstamp_march2023_v1",
+  "backend": "python",
+  "clock_mode": "scenario_clock",
+  "source_type": "observed_exchange_OHLC",
+  "dataset_id": "bitstamp_usdc_usdt_usd_1m_march2023_v1",
+  "design_lock": {
+    "config_hash": "aff76f98c7d8a28896f1473ec39f457d997bf5df1ec443321ba87ff859ee425c",
+    "jobs_hash": "fb5c24b7a8c7c904629736db82d9f486cd51308c42060981918d6d79fac6c1bd",
+    "job_count": 420,
+    "locked_at_utc": "2026-11-27T02:06:56.973414+00:00"
+  },
+  "runs_completed": 420,
+  "failures": [],
+  "elapsed_seconds": 5537.605587400001,
+  "workers": 14,
+  "python": "3.13.14",
+  "numpy": "2.3.5",
+  "trajectories_saved_for_seeds": [
+    0,
+    1,
+    2
+  ],
+  "created_at_utc": "2026-11-27T03:42:22.663304+00:00"
+}

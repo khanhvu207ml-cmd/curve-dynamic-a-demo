@@ -1,0 +1,203 @@
+{
+  "run_id": "evm_two_wave_short_v1_seed101",
+  "backend": "anvil",
+  "clock_mode": "scenario_clock",
+  "scenario_id": "evm_two_wave_short_v1",
+  "dataset_id": "synthetic_evm_two_wave_short_v1",
+  "mechanism": "DA",
+  "agent_seed": 101,
+  "config_hash": "d224317cbf9825fcf46df64528aa46e5f0e6def9696ccce0ae789f0248d15140",
+  "tape_hash": "c3fd6467ee2edefa7168c1b3c9376cb96ccd1b12c9ccd233745d2eaaddfd17af",
+  "window_lock": {
+    "fork_window_minutes": 90,
+    "tick_seconds": 60,
+    "endpoint_rule": "t_star_plus_H",
+    "metrics": [
+      "window_g_min",
+      "window_g_end",
+      "window_usdt_end"
+    ],
+    "window_hash": "78c8970096fdc06dd4ddf37139b71f7fd03d6180f095a754cc2623ad3111ef55"
+  },
+  "increase_guard": "none",
+  "confirmations": 1,
+  "controller_delay_ticks": 1,
+  "arbitrage_delay_ticks": 1,
+  "warmup_ticks": 5,
+  "compiler": {
+    "version": "0.8.30+commit.73712a01.Emscripten.clang",
+    "settings": {
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "viaIR": true,
+      "evmVersion": "cancun",
+      "outputSelection": {
+        "*": {
+          "*": [
+            "abi",
+            "evm.bytecode.object",
+            "evm.deployedBytecode.object"
+          ]
+        }
+      }
+    }
+  },
+  "decision_model": "agent decisions computed off-chain by the ABM against the Python integer mirror; mirror asserted equal to on-chain pool state after every transaction and to every wallet each tick",
+  "pair": {
+    "scenario_id": "evm_two_wave_short_v1",
+    "agent_seed": 101,
+    "backend": "anvil",
+    "t_star": 86,
+    "endpoint": 176,
+    "window_hash": "78c8970096fdc06dd4ddf37139b71f7fd03d6180f095a754cc2623ad3111ef55",
+    "prefix_hash_restore": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7",
+    "prefix_hash_hold": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7",
+    "prefix_hash_python": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7",
+    "prefix_hash_equal": true,
+    "delta_y_usdt_hold_minus_restore": 16337.706842,
+    "delta_Gmin_restore_minus_hold": -0.009907263765572605,
+    "delta_GT_restore_minus_hold": -0.009375876164243513
+  },
+  "branches": {
+    "restore": {
+      "evm": {
+        "chain_id": 31337,
+        "block_number": 1396,
+        "addresses": {
+          "usdc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "usdt": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+          "pool": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+          "clock": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+          "oracle": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+          "controller": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+          "market": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853"
+        },
+        "runtime_bytecode_sha256": {
+          "ResearchPool": "4b0624b4ad40fe044a5a551bcf1b366540cf7c6c98de968af79e41a5c13caadf",
+          "DynamicAController": "2f00aad7590858976aae1df5d92f2c6e68716249d85c6a921b04fb13668fed3a",
+          "ScenarioOracle": "c0a65d6ee1b76f04e279ad539c9d9d4c43acfc4609ce3916da047017e3512c60",
+          "ScenarioClock": "3dfd534ffac889cc2e72bad27bb4e81fdcc0be182bc7841f425afd3004f2977b",
+          "ExternalMarketMock": "fe282bd06978593e1193d1bfa8060436d8ebb71ac0a6ae89720f00e01ba6f006"
+        },
+        "hold": {
+          "used": false,
+          "start_tick": null,
+          "until_tick": null
+        }
+      },
+      "transactions_total": 1396,
+      "transactions_setup": 54,
+      "transactions_failed": 0,
+      "executed_fills": 371,
+      "metrics_from_chain": {
+        "window_g_min": -0.0406522208650284,
+        "window_g_end": -0.03775827745381921,
+        "window_usdt_end": 121176.260363
+      },
+      "fork": {
+        "t_star": 86,
+        "evm_tick": 91,
+        "evm_hash": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7",
+        "python_hash": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7"
+      },
+      "checks": {
+        "pool_state_after_every_tx": 793,
+        "wallets_each_tick": 211,
+        "policy_events": 211
+      },
+      "seconds": 51.233690099999876,
+      "gas_used": {
+        "swap": {
+          "n": 371,
+          "min": 118633,
+          "median": 120031,
+          "max": 132985
+        },
+        "policy_update": {
+          "n": 211,
+          "min": 137840,
+          "median": 141052,
+          "max": 162004
+        },
+        "outside_leg": {
+          "n": 169,
+          "min": 93165,
+          "median": 93217,
+          "max": 110317
+        }
+      }
+    },
+    "hold": {
+      "evm": {
+        "chain_id": 31337,
+        "block_number": 1393,
+        "addresses": {
+          "usdc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "usdt": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+          "pool": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+          "clock": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+          "oracle": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+          "controller": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+          "market": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853"
+        },
+        "runtime_bytecode_sha256": {
+          "ResearchPool": "4b0624b4ad40fe044a5a551bcf1b366540cf7c6c98de968af79e41a5c13caadf",
+          "DynamicAController": "2f00aad7590858976aae1df5d92f2c6e68716249d85c6a921b04fb13668fed3a",
+          "ScenarioOracle": "c0a65d6ee1b76f04e279ad539c9d9d4c43acfc4609ce3916da047017e3512c60",
+          "ScenarioClock": "3dfd534ffac889cc2e72bad27bb4e81fdcc0be182bc7841f425afd3004f2977b",
+          "ExternalMarketMock": "fe282bd06978593e1193d1bfa8060436d8ebb71ac0a6ae89720f00e01ba6f006"
+        },
+        "hold": {
+          "used": true,
+          "start_tick": 86,
+          "until_tick": 176
+        }
+      },
+      "transactions_total": 1393,
+      "transactions_setup": 54,
+      "transactions_failed": 0,
+      "executed_fills": 371,
+      "metrics_from_chain": {
+        "window_g_min": -0.030744957099455794,
+        "window_g_end": -0.0283824012895757,
+        "window_usdt_end": 137513.967205
+      },
+      "fork": {
+        "t_star": 86,
+        "evm_tick": 91,
+        "evm_hash": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7",
+        "python_hash": "1e134a979dce167a1219251f9695798fea45581f2182da17dde796e6ddfafeb7"
+      },
+      "checks": {
+        "pool_state_after_every_tx": 793,
+        "wallets_each_tick": 211,
+        "policy_events": 211
+      },
+      "seconds": 51.16949999999997,
+      "gas_used": {
+        "swap": {
+          "n": 371,
+          "min": 118633,
+          "median": 120031,
+          "max": 132985
+        },
+        "policy_update": {
+          "n": 211,
+          "min": 137840,
+          "median": 142536,
+          "max": 163278
+        },
+        "outside_leg": {
+          "n": 167,
+          "min": 93165,
+          "median": 93217,
+          "max": 110317
+        }
+      }
+    }
+  },
+  "scope": "one representative short two-wave case on local Anvil; not the 30-seed evaluation, not Sepolia; scenario_clock is a mock clock, not block.timestamp ramping",
+  "elapsed_seconds": 102.44019479999952
+}

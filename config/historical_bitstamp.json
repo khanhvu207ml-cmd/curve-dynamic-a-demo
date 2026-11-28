@@ -1,0 +1,188 @@
+{
+ "schema_version": "1.0.0",
+ "phase": "historical_evaluation",
+ "evaluation_id": "historical_bitstamp_march2023_v1",
+ "source_type": "observed_exchange_OHLC",
+ "note": "Hold-out stress test on the Bitstamp USDC/USD and USDT/USD path of 9-15 March 2023. All model, agent and policy parameters are copied unchanged from the locked synthetic evaluation (eval_v1); only the external price path differs. Pool and agents are simulated; this is not Curve swap or reserve data.",
+ "base_from": {
+  "config": "config/evaluation.json",
+  "evaluation_id": "eval_v1"
+ },
+ "base": {
+  "tick_seconds": 60,
+  "warmup_ticks": 5,
+  "warmup_price_usd": [
+   "1",
+   "1"
+  ],
+  "initial_pool_tokens": [
+   "1000000",
+   "1000000"
+  ],
+  "a0": "100",
+  "amin": "5",
+  "base_fee_fraction": "0.0004",
+  "offpeg_multiplier": "5",
+  "admin_share_fraction": "0",
+  "on": "0.02",
+  "off": "0.005",
+  "lambda": "40",
+  "up_per_hour": "50",
+  "down_per_hour": "100",
+  "controller_delay_ticks": 1,
+  "arbitrage_delay_ticks": 1,
+  "retail_delay_ticks": 1,
+  "dw_confirmations": 31,
+  "fork_window_minutes": 240,
+  "retail_count": 20,
+  "retail_start_tokens_each": "100000",
+  "retail_total_intensity_per_minute": "2",
+  "retail_order_median_tokens": "1000",
+  "retail_order_sigma": "0.75",
+  "retail_order_min_tokens": "10",
+  "retail_order_max_tokens": "10000",
+  "retail_max_adverse_cost_fraction": "0.01",
+  "retail_stress_sell_coefficient": "4",
+  "arbitrage_count": 5,
+  "arbitrage_start_tokens_each": "25000",
+  "arbitrage_limit_usdt_each_tick": "10000",
+  "outside_fee_fraction": "0.0001",
+  "cycle_cost_usdt": "0.5",
+  "market_start_tokens_each": "100000000"
+ },
+ "data": {
+  "package_dir": "data/historical/bitstamp_march2023",
+  "dataset_id": "bitstamp_usdc_usdt_usd_1m_march2023_v1",
+  "exchange": "Bitstamp",
+  "event_file": "clean/model_input_event_2023_03_09_to_16.csv",
+  "warmup_file": "clean/warmup_event_5m.csv",
+  "window_utc": [
+   "2023-03-09T00:00:00Z",
+   "2023-03-15T23:59:00Z"
+  ],
+  "rows": 10080,
+  "availability_rule": "close of the candle opened at t is used from t + 60 s; no interpolation, no local fill"
+ },
+ "price_profiles": {
+  "raw": {
+   "role": "primary",
+   "rule": "every Bitstamp close exactly as provided, including zero-volume (stale) minutes and isolated extreme prints"
+  },
+  "causal_median3": {
+   "role": "sensitivity",
+   "rule": "per token, median of the last three available closes (t-2, t-1, t); warm-up rows supply the first ticks; no future price is used; q recomputed from the two USD prices",
+   "declared_reason": "a policy-only check (no LP simulation) showed one isolated Bitstamp print, USDT 1.04755 at 2023-03-13 17:08 UTC (Kraken trades at that minute: 1.0038), re-triggers stress inside the RQ2 window; the profile tests whether conclusions depend on such single-minute prints"
+  }
+ },
+ "agent_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "mechanisms": [
+  "V2",
+  "CH",
+  "CL",
+  "CF",
+  "DA",
+  "DW",
+  "DA_hold"
+ ],
+ "comparisons": {
+  "RQ1": {
+   "treatments": [
+    "DA",
+    "DW",
+    "CF"
+   ],
+   "controls": [
+    "CH",
+    "CL",
+    "V2"
+   ],
+   "extra_pairs": [
+    [
+     "DA",
+     "CF"
+    ],
+    [
+     "DW",
+     "CF"
+    ]
+   ],
+   "metrics": [
+    "g_min",
+    "g_final",
+    "min_usdt",
+    "usdt_end",
+    "lp_fee_revenue_usd",
+    "retail_execution_cost",
+    "retail_fill_rate",
+    "retail_fill_notional_rate"
+   ]
+  },
+  "RQ2": {
+   "treatment": "DA",
+   "control": "DA_hold",
+   "metrics": [
+    "window_g_min",
+    "window_g_end",
+    "window_usdt_end"
+   ]
+  },
+  "RQ3": {
+   "treatment": "DW",
+   "control": "DA",
+   "metrics": [
+    "g_min",
+    "g_final",
+    "min_usdt",
+    "usdt_end",
+    "lp_fee_revenue_usd",
+    "retail_execution_cost",
+    "retail_fill_rate",
+    "retail_fill_notional_rate"
+   ]
+  }
+ },
+ "statistics": {
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20261126,
+  "ci": "percentile 95%",
+  "uncertainty_scope": "agent_randomness_conditional_on_historical_path",
+  "unit": "paired agent seed within one scenario/variant"
+ },
+ "fork_rule": "unchanged: t* is the tick just before DA's first allowed A increase after stress, from observed information only; if absent or t*+H exceeds the data, record no_eligible_fork / insufficient_window and do not choose another split",
+ "save_trajectories_for_seeds": [
+  0,
+  1,
+  2
+ ]
+}

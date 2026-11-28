@@ -1,0 +1,657 @@
+{
+  "network": "sepolia",
+  "chain_id": 11155111,
+  "git_commit": "not a git repository; see code_hash",
+  "code_hash": "671179f7cc2df54eae276ab60cbd26a716c5123bdefc421cdce43ad99d6f666b",
+  "compiler_version": "0.8.30+commit.73712a01.Emscripten.clang",
+  "compiler_settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "viaIR": true,
+    "evmVersion": "cancun",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object"
+        ]
+      }
+    }
+  },
+  "dependency_versions": {
+    "@openzeppelin/contracts": "5.4.0",
+    "solc": "0.8.30",
+    "@foundry-rs/anvil": "1.7.1"
+  },
+  "clock_mode": "scenario_clock",
+  "clock_note": "ScenarioClock is a mock economic clock advanced by the runner; it is not block.timestamp and proves no real-time ramp",
+  "deployer_address": "0x90BC67F57a0C582105378910EAc5C176D7b7212a",
+  "roles_note": "one test wallet holds all roles here (admin, runner, publisher, keeper, trader); role separation is tested on Anvil (B08)",
+  "contracts": {
+    "MockUSDC": {
+      "address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+      "explorer": "https://sepolia.etherscan.io/address/0x06C79E92e71B832d04262Ac4B2038d9cCa82c716"
+    },
+    "MockUSDT": {
+      "address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+      "explorer": "https://sepolia.etherscan.io/address/0xD2CB7E160a242F7629422905d5A8C0b138f5d820"
+    },
+    "ResearchPool": {
+      "address": "0x0922A9e351F78ae332118068F71B4828E9f633F5",
+      "explorer": "https://sepolia.etherscan.io/address/0x0922A9e351F78ae332118068F71B4828E9f633F5"
+    },
+    "ScenarioClock": {
+      "address": "0x23974f03B13f5F089550fe1D008e08DA76ea1052",
+      "explorer": "https://sepolia.etherscan.io/address/0x23974f03B13f5F089550fe1D008e08DA76ea1052"
+    },
+    "ScenarioOracle": {
+      "address": "0x85025570737A89FCd965b75a440f5B81dEAB25D2",
+      "explorer": "https://sepolia.etherscan.io/address/0x85025570737A89FCd965b75a440f5B81dEAB25D2"
+    },
+    "DynamicAController": {
+      "address": "0xe320d9829F6cE67b2dB7bccAFEa47CBa7EF75f23",
+      "explorer": "https://sepolia.etherscan.io/address/0xe320d9829F6cE67b2dB7bccAFEa47CBa7EF75f23"
+    }
+  },
+  "runtime_bytecode_hashes": {
+    "MockUSDC": "0xd10cc6783dc7647e274adc119b8374ebe0d8605e7eeac54ea7fe67e6d43637d6",
+    "MockUSDT": "0xd10cc6783dc7647e274adc119b8374ebe0d8605e7eeac54ea7fe67e6d43637d6",
+    "ResearchPool": "0x64c973163e948357c85724d4303b89c99b8870e6eef7ce5cf3eb809b02bb97dc",
+    "ScenarioClock": "0xcb6fb25df13aceb4466a5bc9a4bd956b78696027d15d1a8424aa6b7c42024c3c",
+    "ScenarioOracle": "0x9216fe5000b4ec6433f30bddcef56df5ff348ef3dfcab0ae994160ed9d891681",
+    "DynamicAController": "0xc92942a04faa86018d10af45c468b78fabb4737c49e5746722d29d530b2a082c"
+  },
+  "config": {
+    "a0": "100000000000000000000",
+    "amin": "5000000000000000000",
+    "on": "20000000000000000",
+    "off": 5000000000000000,
+    "lambda": "40000000000000000000",
+    "up_per_hour": "50000000000000000000",
+    "down_per_hour": "100000000000000000000",
+    "delay": 1,
+    "confirmations": 1,
+    "start_tick": 1,
+    "guard": false,
+    "hold_ticks": 0,
+    "base_fee_raw": 4000000,
+    "admin_share_raw": 0,
+    "offpeg_multiplier_raw": 10000000000,
+    "tick_seconds": 60,
+    "supply_raw": 10000000000000,
+    "liquidity_raw": 1000000000000,
+    "swap_in_raw": 10000000000,
+    "rounds": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "0.9",
+        "1"
+      ]
+    ]
+  },
+  "config_hash": "25095b14ed975d38e2478b6e00ed798a1a88b6533b393d28b32dee4368cce2d5",
+  "deployment_transactions": [
+    {
+      "label": "deploy:MockStablecoin",
+      "transaction_hash": "0xf94c3fe234f4651892c7e3b32edba81d200d88d01b854efc720d97183141c7ed",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 0,
+      "block_number": 12223079,
+      "block_hash": "0xdf78ed5647bf21234e462a77ba03f3075008b7a3ea229d5108c40f03eae9d813",
+      "gas_used": 3110576,
+      "gas_limit": 3763716,
+      "effective_gas_price": 16,
+      "contract_address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+      "logs": [
+        {
+          "address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+          "index": 145,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000009184e72a000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0xf94c3fe234f4651892c7e3b32edba81d200d88d01b854efc720d97183141c7ed"
+    },
+    {
+      "label": "deploy:MockStablecoin",
+      "transaction_hash": "0xb34784bf641640448875eecdc7a906de2490846000f3370d74002fc7f4fd9cdf",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 1,
+      "block_number": 12223080,
+      "block_hash": "0x99692808d0b19b68c8ac6a3ba88df4fa4ece004464e350424a9f6d1e5122d76d",
+      "gas_used": 3110576,
+      "gas_limit": 3763716,
+      "effective_gas_price": 16,
+      "contract_address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+      "logs": [
+        {
+          "address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+          "index": 239,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000009184e72a000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0xb34784bf641640448875eecdc7a906de2490846000f3370d74002fc7f4fd9cdf"
+    },
+    {
+      "label": "deploy:ResearchPool",
+      "transaction_hash": "0x6a89b7d3bfce7337485a200ce184c1966998b4094d915b7e23ced88f30eab477",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 2,
+      "block_number": 12223082,
+      "block_hash": "0xc16fe759d1ebe9735bd9184f165aa9a4e5b39c3a54fe8c431ed0641698640ca5",
+      "gas_used": 10606788,
+      "gas_limit": 12830563,
+      "effective_gas_price": 16,
+      "contract_address": "0x0922A9e351F78ae332118068F71B4828E9f633F5",
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0x6a89b7d3bfce7337485a200ce184c1966998b4094d915b7e23ced88f30eab477"
+    },
+    {
+      "label": "deploy:ScenarioClock",
+      "transaction_hash": "0x5e7a55e2c34e0fd2b615b72043cd713ee60fc4c88daab419c60a34bc25acc3ae",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 3,
+      "block_number": 12223083,
+      "block_hash": "0x05c9565b573183aca72d93bac48507865ac940a08cc06cb577e69c8f5e242d12",
+      "gas_used": 1016881,
+      "gas_limit": 1231342,
+      "effective_gas_price": 17,
+      "contract_address": "0x23974f03B13f5F089550fe1D008e08DA76ea1052",
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0x5e7a55e2c34e0fd2b615b72043cd713ee60fc4c88daab419c60a34bc25acc3ae"
+    },
+    {
+      "label": "deploy:ScenarioOracle",
+      "transaction_hash": "0x3ab883714937567346bad1e8c467d8336d61708000eb48a439f072243e478574",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 4,
+      "block_number": 12223086,
+      "block_hash": "0x18b564a11cc39ecd334866990c6168b0981d94114c7e1d0821d324c6457ca719",
+      "gas_used": 2569634,
+      "gas_limit": 3109434,
+      "effective_gas_price": 17,
+      "contract_address": "0x85025570737A89FCd965b75a440f5B81dEAB25D2",
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0x3ab883714937567346bad1e8c467d8336d61708000eb48a439f072243e478574"
+    },
+    {
+      "label": "deploy:DynamicAController",
+      "transaction_hash": "0xc38cc9676a84855c63f3a4d8489532e369e4d3e8d911a19b93f1ec09964ba24b",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 5,
+      "block_number": 12223087,
+      "block_hash": "0x4510157253ad4b2bc68f998117741eb399ea3c4c5573612eb8b49bc77dbdb683",
+      "gas_used": 7568574,
+      "gas_limit": 9155770,
+      "effective_gas_price": 18,
+      "contract_address": "0xe320d9829F6cE67b2dB7bccAFEa47CBa7EF75f23",
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0xc38cc9676a84855c63f3a4d8489532e369e4d3e8d911a19b93f1ec09964ba24b"
+    }
+  ],
+  "smoke_transactions": [
+    {
+      "label": "setController",
+      "transaction_hash": "0xc167c2965ef27bb3076cfb51750586e28a37ce92c4506c9d8659645b606544d8",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 6,
+      "block_number": 12223088,
+      "block_hash": "0xe6d5d963a648e0d044f3d7c69918d2dd0cae0df23a9cac39d82ec8e7b7329a04",
+      "gas_used": 126289,
+      "gas_limit": 152847,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0xc167c2965ef27bb3076cfb51750586e28a37ce92c4506c9d8659645b606544d8"
+    },
+    {
+      "label": "approve:USDC",
+      "transaction_hash": "0x4831d7a9775577670acdf6573fcd5ed9f00feb88b334a9163f584e0936cf909a",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 7,
+      "block_number": 12223089,
+      "block_hash": "0x793be960079db5ea5530f8a4d156e7bf36ea93caac4f505ddd803ce3456a59b7",
+      "gas_used": 128189,
+      "gas_limit": 155137,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+          "index": 231,
+          "topics": [
+            "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5"
+          ],
+          "data": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x4831d7a9775577670acdf6573fcd5ed9f00feb88b334a9163f584e0936cf909a"
+    },
+    {
+      "label": "approve:USDT",
+      "transaction_hash": "0x6cc7cc8ec71ad8fb12ce75c5419035fd18be735d34537cd1140652daa71b9233",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 8,
+      "block_number": 12223090,
+      "block_hash": "0x7cda185e9f184622bf85ea83d45f2a3c943a5638075999715eb322b024084d77",
+      "gas_used": 128189,
+      "gas_limit": 155137,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+          "index": 160,
+          "topics": [
+            "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5"
+          ],
+          "data": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x6cc7cc8ec71ad8fb12ce75c5419035fd18be735d34537cd1140652daa71b9233"
+    },
+    {
+      "label": "initializeLiquidity",
+      "transaction_hash": "0x97d52f746fca3a1a3db86a0d749c8486699586f0e3f55df158ec9ab798adc9ff",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 9,
+      "block_number": 12223091,
+      "block_hash": "0x1717e75c74d04ff07966d396b1d8a42aab7ec0a55870bb70e6a93e16a9e0b1b5",
+      "gas_used": 529865,
+      "gas_limit": 654651,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+          "index": 73,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000000e8d4a51000"
+        },
+        {
+          "address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+          "index": 74,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000000e8d4a51000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x97d52f746fca3a1a3db86a0d749c8486699586f0e3f55df158ec9ab798adc9ff"
+    },
+    {
+      "label": "publishRound:0",
+      "transaction_hash": "0xb66ce960cf14aaef4d86911afdfb8c6cd67a508b6b8e8b44bcb926ee00602fe2",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 10,
+      "block_number": 12223092,
+      "block_hash": "0xfc2fbadc18b61c7e07f311f6f88e74e5030055786ca19b5237bd90a6c7f77d48",
+      "gas_used": 574266,
+      "gas_limit": 695989,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x85025570737A89FCd965b75a440f5B81dEAB25D2",
+          "index": 264,
+          "topics": [
+            "0xb99ee639270ea842bfd9d5681f9f23fc503991c06c3e6744194ad314946c1efd",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000000000000000000000000000000de0b6b3a7640000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0xb66ce960cf14aaef4d86911afdfb8c6cd67a508b6b8e8b44bcb926ee00602fe2"
+    },
+    {
+      "label": "advance:1",
+      "transaction_hash": "0xc512408f892b02166c08039234af04ec8adbe52c091d7d6d915ebe95779d7553",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 11,
+      "block_number": 12223093,
+      "block_hash": "0x565a90c9a6dd3d1fd8aba9667dcedd85a81f4bf59cd846af0f7971653a8db07e",
+      "gas_used": 125471,
+      "gas_limit": 151862,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0xc512408f892b02166c08039234af04ec8adbe52c091d7d6d915ebe95779d7553"
+    },
+    {
+      "label": "publishRound:1",
+      "transaction_hash": "0x72c1d944cbd7a98c92faa655e878f46961fbd8fa2b0833c2372422904b9598c1",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 12,
+      "block_number": 12223094,
+      "block_hash": "0x07727746f24bbb13516da13650ed90e2ae8e6ac9526956d36493ac9869c0e937",
+      "gas_used": 476346,
+      "gas_limit": 577552,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x85025570737A89FCd965b75a440f5B81dEAB25D2",
+          "index": 175,
+          "topics": [
+            "0xb99ee639270ea842bfd9d5681f9f23fc503991c06c3e6744194ad314946c1efd",
+            "0x0000000000000000000000000000000000000000000000000000000000000001"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000c7d713b49da00000000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000000000000000000000000000000c7d713b49da0000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x72c1d944cbd7a98c92faa655e878f46961fbd8fa2b0833c2372422904b9598c1"
+    },
+    {
+      "label": "updatePolicy:1",
+      "transaction_hash": "0x1c94098c4b6b13a1d05c6b86d0211698321dd2f9038735744d4fc9644c42e7a0",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 13,
+      "block_number": 12223095,
+      "block_hash": "0x8d3015dded08957ce4eba104438a3435a2595c3b9f1bbe856760ffd82e42270a",
+      "gas_used": 141140,
+      "gas_limit": 170739,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x0922A9e351F78ae332118068F71B4828E9f633F5",
+          "index": 131,
+          "topics": [
+            "0x197fa3a44c98d4c3727084701453096b7f74ece7ca6fb5c164227ef209cd2442"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000056bc75e2d631000000000000000000000000000000000000000000000000000056bc75e2d63100000"
+        },
+        {
+          "address": "0xe320d9829F6cE67b2dB7bccAFEa47CBa7EF75f23",
+          "index": 132,
+          "topics": [
+            "0x47903cbf195d60a212bf4d8777bfdcf8b9d9bb614b74df3881d63ddc73ccbb2f",
+            "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a7640000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000056bc75e2d631000000000000000000000000000000000000000000000000000056bc75e2d631000000000000000000000000000000000000000000000000000056bc75e2d63100000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x1c94098c4b6b13a1d05c6b86d0211698321dd2f9038735744d4fc9644c42e7a0"
+    },
+    {
+      "label": "advance:2",
+      "transaction_hash": "0xe32e34ed4b86338840c37f1c078e873bfd5e8ce949ebc51ef8a4ed64e1f0c9a5",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 14,
+      "block_number": 12223096,
+      "block_hash": "0x040303a4b555827da39613f094f02ea438a463ee306fba413bdf4ed75d1d79bf",
+      "gas_used": 27551,
+      "gas_limit": 33475,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [],
+      "explorer": "https://sepolia.etherscan.io/tx/0xe32e34ed4b86338840c37f1c078e873bfd5e8ce949ebc51ef8a4ed64e1f0c9a5"
+    },
+    {
+      "label": "publishRound:2",
+      "transaction_hash": "0x05148d369b69cf57e5d8281fe6d74e4356835d2868c027343b7945025c0a06f1",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 15,
+      "block_number": 12223097,
+      "block_hash": "0xff15784619a86780c8bd3702789b241390197621713999b84507f7ab7b4befc9",
+      "gas_used": 476346,
+      "gas_limit": 577552,
+      "effective_gas_price": 18,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x85025570737A89FCd965b75a440f5B81dEAB25D2",
+          "index": 221,
+          "topics": [
+            "0xb99ee639270ea842bfd9d5681f9f23fc503991c06c3e6744194ad314946c1efd",
+            "0x0000000000000000000000000000000000000000000000000000000000000002"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000c7d713b49da00000000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000000000000000000000000000000c7d713b49da0000"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x05148d369b69cf57e5d8281fe6d74e4356835d2868c027343b7945025c0a06f1"
+    },
+    {
+      "label": "updatePolicy:2",
+      "transaction_hash": "0xe264a120288f329138a591f5092ae95ad4ca4e2c7ef71a31a8174cfdf4559960",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 16,
+      "block_number": 12223099,
+      "block_hash": "0x7db96b2416c0a60716d8e6c21fe542c48acef4cb69bb1f358b24dc506154e2cd",
+      "gas_used": 261154,
+      "gas_limit": 317272,
+      "effective_gas_price": 17,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x0922A9e351F78ae332118068F71B4828E9f633F5",
+          "index": 296,
+          "topics": [
+            "0x197fa3a44c98d4c3727084701453096b7f74ece7ca6fb5c164227ef209cd2442"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000056bc75e2d6310000000000000000000000000000000000000000000000000000554a62daca1695556"
+        },
+        {
+          "address": "0xe320d9829F6cE67b2dB7bccAFEa47CBa7EF75f23",
+          "index": 297,
+          "topics": [
+            "0x47903cbf195d60a212bf4d8777bfdcf8b9d9bb614b74df3881d63ddc73ccbb2f",
+            "0x0000000000000000000000000000000000000000000000000000000000000002",
+            "0x0000000000000000000000000000000000000000000000000000000000000001"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000c7d713b49da0000000000000000000000000000000000000000000000000000016345785d8a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000056bc75e2d631000000000000000000000000000000000000000000000000000004563918244f4000000000000000000000000000000000000000000000000000554a62daca1695556"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0xe264a120288f329138a591f5092ae95ad4ca4e2c7ef71a31a8174cfdf4559960"
+    },
+    {
+      "label": "swap:0->1",
+      "transaction_hash": "0x4736f011c5283f7a42ada47982f75a5ec7c9af79a857d87ef25a422b978c43ae",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 17,
+      "block_number": 12223101,
+      "block_hash": "0xa4e486d2f3b690ecdd64a519b68854d1f3371f592c2a20e1d50a60a80b420d11",
+      "gas_used": 258805,
+      "gas_limit": 325508,
+      "effective_gas_price": 17,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+          "index": 156,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000000002540be400"
+        },
+        {
+          "address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+          "index": 157,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000000000253c72383"
+        },
+        {
+          "address": "0x0922A9e351F78ae332118068F71B4828E9f633F5",
+          "index": 158,
+          "topics": [
+            "0x08b3bea8265f9d07f0c4fde64513e3d6c0be989ba37dadd8a29a038ab0f99211",
+            "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000000002540be4000000000000000000000000000000000000000000000000000000000253c7238300000000000000000000000000000000000000000000000000000000003d0835000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003d090000000000000000000000000000000000000000000000000554a62daca1695556"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0x4736f011c5283f7a42ada47982f75a5ec7c9af79a857d87ef25a422b978c43ae"
+    },
+    {
+      "label": "swap:1->0",
+      "transaction_hash": "0xa8d832cd3513667135503c9e3f1b75f1e415352897e992ab927e66437c1687d9",
+      "status": "CONFIRMED",
+      "receipt_status": 1,
+      "nonce": 18,
+      "block_number": 12223102,
+      "block_hash": "0x93bf0fe0db013700918eabc2ac1e7422f00467fdb64a85e27e7943027d30d42d",
+      "gas_used": 163669,
+      "gas_limit": 212250,
+      "effective_gas_price": 17,
+      "contract_address": null,
+      "logs": [
+        {
+          "address": "0xD2CB7E160a242F7629422905d5A8C0b138f5d820",
+          "index": 100,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000000002540be400"
+        },
+        {
+          "address": "0x06C79E92e71B832d04262Ac4B2038d9cCa82c716",
+          "index": 101,
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000922a9e351f78ae332118068f71b4828e9f633f5",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000000000253d691b0"
+        },
+        {
+          "address": "0x0922A9e351F78ae332118068F71B4828E9f633F5",
+          "index": 102,
+          "topics": [
+            "0x08b3bea8265f9d07f0c4fde64513e3d6c0be989ba37dadd8a29a038ab0f99211",
+            "0x0000000000000000000000000000000000000000000000000000000000000002",
+            "0x00000000000000000000000090bc67f57a0c582105378910eac5c176d7b7212a",
+            "0x0000000000000000000000000000000000000000000000000000000000000001"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000000002540be4000000000000000000000000000000000000000000000000000000000253d691b000000000000000000000000000000000000000000000000000000000003d09ca000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003d090000000000000000000000000000000000000000000000000554a62daca1695556"
+        }
+      ],
+      "explorer": "https://sepolia.etherscan.io/tx/0xa8d832cd3513667135503c9e3f1b75f1e415352897e992ab927e66437c1687d9"
+    }
+  ],
+  "smoke_results": {
+    "liquidity": {
+      "pool_before_raw": [
+        0,
+        0
+      ],
+      "pool_after_raw": [
+        1000000000000,
+        1000000000000
+      ]
+    },
+    "policy_tick_1": {
+      "stress": false,
+      "a_after_wad": "100000000000000000000"
+    },
+    "policy_tick_2": {
+      "stress": true,
+      "a_before_wad": "100000000000000000000",
+      "a_after_wad": "98333333333333333334"
+    },
+    "swaps": [
+      {
+        "token_in": 0,
+        "amount_in_raw": 10000000000,
+        "amount_out_raw": 9995494275,
+        "wallet_before_raw": [
+          9000000000000,
+          9000000000000
+        ],
+        "wallet_after_raw": [
+          8990000000000,
+          9009995494275
+        ],
+        "a_wad": "98333333333333333334",
+        "transaction_hash": "0x4736f011c5283f7a42ada47982f75a5ec7c9af79a857d87ef25a422b978c43ae"
+      },
+      {
+        "token_in": 1,
+        "amount_in_raw": 10000000000,
+        "amount_out_raw": 9996505520,
+        "wallet_before_raw": [
+          8990000000000,
+          9009995494275
+        ],
+        "wallet_after_raw": [
+          8999996505520,
+          8999995494275
+        ],
+        "a_wad": "98333333333333333334",
+        "transaction_hash": "0xa8d832cd3513667135503c9e3f1b75f1e415352897e992ab927e66437c1687d9"
+      }
+    ],
+    "final_pool_state": {
+      "lp_reserves_raw": [
+        1000003494480,
+        1000004505725
+      ],
+      "admin_raw": [
+        0,
+        0
+      ],
+      "surplus_raw": [
+        0,
+        0
+      ],
+      "a_wad": "98333333333333333334"
+    },
+    "python_parity": "policy events, quotes and pool state equal the Python integer model"
+  },
+  "total_gas_used": 31400309,
+  "source_verification": "not verified on an explorer; ABI, source, build settings and runtime bytecode hashes are provided for comparison",
+  "deployed_at_utc": "2026-11-27T11:39:05.843169+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "curve-dynamic-a-demo",
+  "version": "0.3.0",
+  "description": "Research demo of StableSwap Dynamic A with ABM and signed Anvil transactions",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.cjs",
+    "test": "node scripts/py.cjs scripts/run_unit_tests.py",
+    "compile": "node scripts/compile.cjs",
+    "smoke": "node scripts/compile.cjs && node scripts/py.cjs scripts/run_evm_smoke.py",
+    "two-wave": "node scripts/compile.cjs && node scripts/py.cjs scripts/run_evm_two_wave.py",
+    "pilot": "node scripts/py.cjs scripts/run_pilot.py",
+    "report": "node scripts/py.cjs scripts/summarize_evidence.py",
+    "evaluate:lock": "node scripts/py.cjs scripts/run_evaluation.py --lock",
+    "evaluate": "node scripts/py.cjs scripts/run_evaluation.py --run && node scripts/py.cjs scripts/report_evaluation.py",
+    "evaluate:report": "node scripts/py.cjs scripts/run_evaluation.py --analyze && node scripts/py.cjs scripts/report_evaluation.py",
+    "historical:lock": "node scripts/py.cjs scripts/run_historical.py --lock",
+    "historical:smoke": "node scripts/py.cjs scripts/run_historical.py --smoke",
+    "historical": "node scripts/py.cjs scripts/run_historical.py --run && node scripts/py.cjs scripts/report_historical.py",
+    "historical:report": "node scripts/py.cjs scripts/run_historical.py --analyze && node scripts/py.cjs scripts/report_historical.py",
+    "dashboard": "node scripts/py.cjs -m streamlit run app/streamlit_app.py --browser.gatherUsageStats false",
+    "sepolia:check": "node scripts/py.cjs scripts/deploy_sepolia.py --check",
+    "sepolia:rehearsal": "node scripts/compile.cjs && node scripts/py.cjs scripts/deploy_sepolia.py --rehearsal",
+    "sepolia:deploy": "node scripts/compile.cjs && node scripts/py.cjs scripts/deploy_sepolia.py --deploy",
+    "check": "npm run test && npm run smoke && npm run two-wave && npm run pilot && npm run report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@foundry-rs/anvil": "1.7.1",
+    "@openzeppelin/contracts": "5.4.0",
+    "solc": "0.8.30"
+  }
+}

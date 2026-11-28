@@ -1,0 +1,134 @@
+{
+  "contractName": "IResearchPool",
+  "sourceName": "contracts/interfaces/IResearchPool.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "getPoolState",
+      "outputs": [
+        {
+          "internalType": "uint256[2]",
+          "name": "lpReservesRaw",
+          "type": "uint256[2]"
+        },
+        {
+          "internalType": "uint256[2]",
+          "name": "adminBalancesRaw",
+          "type": "uint256[2]"
+        },
+        {
+          "internalType": "uint256[2]",
+          "name": "surplusRaw",
+          "type": "uint256[2]"
+        },
+        {
+          "internalType": "uint256",
+          "name": "aWad",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint8",
+          "name": "tokenIn",
+          "type": "uint8"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amountInRaw",
+          "type": "uint256"
+        }
+      ],
+      "name": "quoteExactIn",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "amountOutRaw",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "feeOutRaw",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "adminOutRaw",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "effectiveFeeRaw",
+              "type": "uint256"
+            }
+          ],
+          "internalType": "struct IResearchPool.Quote",
+          "name": "",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "nextAWad",
+          "type": "uint256"
+        }
+      ],
+      "name": "setAFromController",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint8",
+          "name": "tokenIn",
+          "type": "uint8"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amountInRaw",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "minOutRaw",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "deadline",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "recipient",
+          "type": "address"
+        }
+      ],
+      "name": "swapExactIn",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "amountOutRaw",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x"
+}

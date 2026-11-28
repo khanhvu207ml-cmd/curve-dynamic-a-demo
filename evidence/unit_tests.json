@@ -1,0 +1,336 @@
+{
+  "tests_run": 66,
+  "success": true,
+  "cases": [
+    {
+      "test": "test_dashboard.DashboardAppTests.test_anvil_run_shows_chain_and_clock",
+      "status": "PASS",
+      "elapsed_seconds": 21.50367710000137
+    },
+    {
+      "test": "test_dashboard.DashboardAppTests.test_evaluation_tab_shows_historical_results_not_blocked",
+      "status": "PASS",
+      "elapsed_seconds": 2.3782820999913383
+    },
+    {
+      "test": "test_dashboard.DashboardAppTests.test_python_run_shows_python_and_no_onchain_badge",
+      "status": "PASS",
+      "elapsed_seconds": 1.7334792999899946
+    },
+    {
+      "test": "test_dashboard.DashboardAppTests.test_verification_tab_does_not_invent_pass",
+      "status": "PASS",
+      "elapsed_seconds": 0.8239115999895148
+    },
+    {
+      "test": "test_dashboard.ProvenanceTests.test_evm_backends_are_labelled_with_their_chain",
+      "status": "PASS",
+      "elapsed_seconds": 6.17999758105725e-05
+    },
+    {
+      "test": "test_dashboard.ProvenanceTests.test_hex_hash_columns_stay_strings",
+      "status": "PASS",
+      "elapsed_seconds": 0.00037930000689812005
+    },
+    {
+      "test": "test_dashboard.ProvenanceTests.test_historical_evaluation_loads_with_both_profiles",
+      "status": "PASS",
+      "elapsed_seconds": 0.007873800001107156
+    },
+    {
+      "test": "test_dashboard.ProvenanceTests.test_python_run_is_not_onchain",
+      "status": "PASS",
+      "elapsed_seconds": 4.959999932907522e-05
+    },
+    {
+      "test": "test_dashboard.ProvenanceTests.test_saved_pilot_run_loads_as_python",
+      "status": "PASS",
+      "elapsed_seconds": 0.0007792999967932701
+    },
+    {
+      "test": "test_dashboard.ProvenanceTests.test_unknown_backend_is_rejected_not_guessed",
+      "status": "PASS",
+      "elapsed_seconds": 8.289999095723033e-05
+    },
+    {
+      "test": "test_deploy_metadata.CodeHashTests.test_hash_is_independent_of_listing_order",
+      "status": "PASS",
+      "elapsed_seconds": 0.13871020000078715
+    },
+    {
+      "test": "test_deploy_metadata.CodeHashTests.test_manifest_hashes_are_reproduced_from_current_sources",
+      "status": "PASS",
+      "elapsed_seconds": 0.00911329998052679
+    },
+    {
+      "test": "test_deploy_metadata.PreflightGasTests.test_estimate_covers_the_measured_sepolia_run",
+      "status": "PASS",
+      "elapsed_seconds": 0.0034601000079419464
+    },
+    {
+      "test": "test_engine.EngineTests.test_lagged_profitable_decision_can_lose_at_execution",
+      "status": "PASS",
+      "elapsed_seconds": 0.005059499992057681
+    },
+    {
+      "test": "test_engine.EngineTests.test_missing_warmup_is_an_error_not_current_price_fallback",
+      "status": "PASS",
+      "elapsed_seconds": 0.0011706000077538192
+    },
+    {
+      "test": "test_engine.EngineTests.test_pair_equal_prefix_hash_and_token_conservation",
+      "status": "PASS",
+      "elapsed_seconds": 0.38907850001123734
+    },
+    {
+      "test": "test_engine.EngineTests.test_scenario_q_is_ratio_of_two_usd_series",
+      "status": "PASS",
+      "elapsed_seconds": 0.0009394999942742288
+    },
+    {
+      "test": "test_engine.EngineTests.test_tape_deterministic_and_no_future_price_dependency",
+      "status": "PASS",
+      "elapsed_seconds": 0.37896010000258684
+    },
+    {
+      "test": "test_engine.EngineTests.test_zero_retail_zero_arbitrage_HOLD_and_both_tokens_devalue",
+      "status": "PASS",
+      "elapsed_seconds": 0.004723599995486438
+    },
+    {
+      "test": "test_evaluation_design.LockTests.test_lock_refuses_changed_config",
+      "status": "PASS",
+      "elapsed_seconds": 0.20525780000025406
+    },
+    {
+      "test": "test_evaluation_design.PairingTests.test_missing_pair_is_an_error",
+      "status": "PASS",
+      "elapsed_seconds": 0.00016080000204965472
+    },
+    {
+      "test": "test_evaluation_design.PairingTests.test_pair_must_share_tape_and_config",
+      "status": "PASS",
+      "elapsed_seconds": 7.909999112598598e-05
+    },
+    {
+      "test": "test_evaluation_design.PairingTests.test_signs",
+      "status": "PASS",
+      "elapsed_seconds": 6.260001100599766e-05
+    },
+    {
+      "test": "test_evaluation_design.ScenarioTests.test_base_path_is_table_4_2",
+      "status": "PASS",
+      "elapsed_seconds": 4.759998410008848e-05
+    },
+    {
+      "test": "test_evaluation_design.ScenarioTests.test_both_devalue_keeps_q_at_one",
+      "status": "PASS",
+      "elapsed_seconds": 0.0010646000155247748
+    },
+    {
+      "test": "test_evaluation_design.ScenarioTests.test_equal_depth_second_trough_equals_first_in_q",
+      "status": "PASS",
+      "elapsed_seconds": 0.0024136999854817986
+    },
+    {
+      "test": "test_evaluation_design.ScenarioTests.test_every_variant_has_room_for_t_star_plus_H",
+      "status": "PASS",
+      "elapsed_seconds": 0.000238799984799698
+    },
+    {
+      "test": "test_evaluation_design.ScenarioTests.test_plateau_shifts_later_anchors_and_horizon",
+      "status": "PASS",
+      "elapsed_seconds": 0.004526500008068979
+    },
+    {
+      "test": "test_evaluation_design.ScenarioTests.test_thirty_paired_seeds_and_job_count",
+      "status": "PASS",
+      "elapsed_seconds": 0.00268320000031963
+    },
+    {
+      "test": "test_historical.ConfigTests.test_parameters_identical_to_locked_synthetic_evaluation",
+      "status": "PASS",
+      "elapsed_seconds": 0.0007748000207357109
+    },
+    {
+      "test": "test_historical.ConfigTests.test_profiles_declared_with_one_primary",
+      "status": "PASS",
+      "elapsed_seconds": 3.860000288113952e-05
+    },
+    {
+      "test": "test_historical.LoaderTests.test_median3_is_causal",
+      "status": "PASS",
+      "elapsed_seconds": 0.00013520001084543765
+    },
+    {
+      "test": "test_historical.LoaderTests.test_median3_removes_the_declared_bitstamp_print_only_as_a_profile",
+      "status": "PASS",
+      "elapsed_seconds": 0.0003163999936077744
+    },
+    {
+      "test": "test_historical.LoaderTests.test_raw_profile_is_the_file_unchanged",
+      "status": "PASS",
+      "elapsed_seconds": 0.06540540000423789
+    },
+    {
+      "test": "test_historical.LoaderTests.test_real_warmup_feeds_lagged_observation",
+      "status": "PASS",
+      "elapsed_seconds": 8.529998012818396e-05
+    },
+    {
+      "test": "test_historical.LoaderTests.test_rows_warmup_and_q",
+      "status": "PASS",
+      "elapsed_seconds": 0.002948799985460937
+    },
+    {
+      "test": "test_historical.LoaderTests.test_tampered_file_is_rejected",
+      "status": "PASS",
+      "elapsed_seconds": 0.049029900023015216
+    },
+    {
+      "test": "test_math_policy.MathTests.test_admin_ledger_and_both_directions",
+      "status": "PASS",
+      "elapsed_seconds": 0.0001990000018849969
+    },
+    {
+      "test": "test_math_policy.MathTests.test_balanced_D_and_imbalanced_residual",
+      "status": "PASS",
+      "elapsed_seconds": 0.00012159999459981918
+    },
+    {
+      "test": "test_math_policy.MathTests.test_domain_and_zero_output_rejection",
+      "status": "PASS",
+      "elapsed_seconds": 9.560000034980476e-05
+    },
+    {
+      "test": "test_math_policy.MathTests.test_dynamic_fee_balanced_and_offpeg",
+      "status": "PASS",
+      "elapsed_seconds": 3.9700011257082224e-05
+    },
+    {
+      "test": "test_math_policy.MathTests.test_exp_against_decimal_domain",
+      "status": "PASS",
+      "elapsed_seconds": 0.06186399998841807
+    },
+    {
+      "test": "test_math_policy.MathTests.test_round_trip_never_creates_free_tokens",
+      "status": "PASS",
+      "elapsed_seconds": 0.0001728000061120838
+    },
+    {
+      "test": "test_math_policy.MathTests.test_stable_quote_independent_analytic_reference",
+      "status": "PASS",
+      "elapsed_seconds": 0.3228493999922648
+    },
+    {
+      "test": "test_math_policy.MathTests.test_v2_published_fixtures",
+      "status": "PASS",
+      "elapsed_seconds": 0.00010369997471570969
+    },
+    {
+      "test": "test_math_policy.PolicyTests.test_counter_reset_and_no_increase_during_stress",
+      "status": "PASS",
+      "elapsed_seconds": 0.0005343000229913741
+    },
+    {
+      "test": "test_math_policy.PolicyTests.test_hysteresis_guard_changes_only_increase_condition",
+      "status": "PASS",
+      "elapsed_seconds": 0.0006768999737687409
+    },
+    {
+      "test": "test_math_policy.PolicyTests.test_off_boundary_counts_and_K31_means_30_intervals",
+      "status": "PASS",
+      "elapsed_seconds": 0.00019649998284876347
+    },
+    {
+      "test": "test_math_policy.PolicyTests.test_on_boundary_is_strict",
+      "status": "PASS",
+      "elapsed_seconds": 6.160000339150429e-05
+    },
+    {
+      "test": "test_math_policy.PolicyTests.test_rate_caps_and_A_bounds_independently",
+      "status": "PASS",
+      "elapsed_seconds": 0.0015204999945126474
+    },
+    {
+      "test": "test_math_policy.PolicyTests.test_unique_sequential_ticks",
+      "status": "PASS",
+      "elapsed_seconds": 6.86999992467463e-05
+    },
+    {
+      "test": "test_statistics.StatisticsTests.test_bootstrap_pairs_and_missing_run",
+      "status": "PASS",
+      "elapsed_seconds": 0.004134000017074868
+    },
+    {
+      "test": "test_statistics.StatisticsTests.test_min_and_endpoint_are_different",
+      "status": "PASS",
+      "elapsed_seconds": 3.190001007169485e-05
+    },
+    {
+      "test": "test_statistics.StatisticsTests.test_y_sign_and_fill_denominator",
+      "status": "PASS",
+      "elapsed_seconds": 3.0399998649954796e-05
+    },
+    {
+      "test": "test_t1_additions.B12JournalTests.test_classification",
+      "status": "PASS",
+      "elapsed_seconds": 3.920000744983554e-05
+    },
+    {
+      "test": "test_t1_additions.B12JournalTests.test_only_confirmed_becomes_fill_and_pending_halts",
+      "status": "PASS",
+      "elapsed_seconds": 9.210000280290842e-05
+    },
+    {
+      "test": "test_t1_additions.E04NoTradeTests.test_balanced_pool_at_peg_chooses_no_trade",
+      "status": "PASS",
+      "elapsed_seconds": 0.007019699987722561
+    },
+    {
+      "test": "test_t1_additions.E04NoTradeTests.test_engine_no_trade_leaves_every_balance_untouched",
+      "status": "PASS",
+      "elapsed_seconds": 0.15772180000203662
+    },
+    {
+      "test": "test_t1_additions.E04NoTradeTests.test_gross_edge_smaller_than_gas_is_no_trade",
+      "status": "PASS",
+      "elapsed_seconds": 0.0036109999928157777
+    },
+    {
+      "test": "test_t1_additions.E04NoTradeTests.test_no_inventory_means_no_trade",
+      "status": "PASS",
+      "elapsed_seconds": 3.91000066883862e-05
+    },
+    {
+      "test": "test_t1_additions.E12WindowLockTests.test_both_branches_use_the_locked_window",
+      "status": "PASS",
+      "elapsed_seconds": 0.35036070001660846
+    },
+    {
+      "test": "test_t1_additions.E12WindowLockTests.test_branch_specific_endpoint_is_rejected",
+      "status": "PASS",
+      "elapsed_seconds": 0.34802960001979955
+    },
+    {
+      "test": "test_t1_additions.E12WindowLockTests.test_changed_window_after_lock_is_rejected",
+      "status": "PASS",
+      "elapsed_seconds": 0.0032979999959934503
+    },
+    {
+      "test": "test_t1_additions.E12WindowLockTests.test_edited_lock_file_is_rejected",
+      "status": "PASS",
+      "elapsed_seconds": 0.0008520999981556088
+    },
+    {
+      "test": "test_t1_additions.M10DomainTests.test_pool_and_policy_config_errors",
+      "status": "PASS",
+      "elapsed_seconds": 0.00013920001219958067
+    },
+    {
+      "test": "test_t1_additions.M10DomainTests.test_solver_and_exp_domain_errors",
+      "status": "PASS",
+      "elapsed_seconds": 4.1799998143687844e-05
+    }
+  ]
+}

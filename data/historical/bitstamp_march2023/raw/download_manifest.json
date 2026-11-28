@@ -1,0 +1,1707 @@
+{
+  "dataset_id": "bitstamp_usdc_usdt_usd_1m_march2023_v1",
+  "source_type": "exchange_public_spot_OHLC_API",
+  "exchange": "Bitstamp",
+  "documentation": "https://www.bitstamp.net/api/",
+  "raw_period_start_utc": "2023-02-28T00:00:00Z",
+  "raw_period_end_exclusive_utc": "2023-04-01T00:00:00Z",
+  "requested_month": "2023-03",
+  "quote_currency": "USD",
+  "step_seconds": 60,
+  "request_count": 94,
+  "requests": [
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677602340",
+      "request_window_start_utc": "2023-02-28T00:00:00Z",
+      "request_window_end_exclusive_utc": "2023-02-28T16:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:15 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:15.571169+00:00",
+      "path": "raw/bitstamp/usdcusd/1677542400_1677602400.json",
+      "sha256": "3e327a39cfd1c4f9ad014d8e7e90df2798fcac9306ff78e5364aa316eddbc9f5",
+      "bytes": 126230
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677662340",
+      "request_window_start_utc": "2023-02-28T16:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-01T09:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:15 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:15.555033+00:00",
+      "path": "raw/bitstamp/usdcusd/1677602400_1677662400.json",
+      "sha256": "9ff8c13d2ec12a63da7615818125fe5ba02c33f6a2e5320500fc3cc012df57a2",
+      "bytes": 126250
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677722340",
+      "request_window_start_utc": "2023-03-01T09:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-02T02:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:15 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:15.667484+00:00",
+      "path": "raw/bitstamp/usdcusd/1677662400_1677722400.json",
+      "sha256": "0ff12dfc6ba4a54aa32530fe91e3713a6b45f5c36e200b468e6c9aaa6732051d",
+      "bytes": 126239
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677782340",
+      "request_window_start_utc": "2023-03-02T02:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-02T18:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:21 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:21.480688+00:00",
+      "path": "raw/bitstamp/usdcusd/1677722400_1677782400.json",
+      "sha256": "947b070c8c9bf2ff1bda79dff781fdf7c10253560727c186c91af1e052a90c19",
+      "bytes": 126204
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677842340",
+      "request_window_start_utc": "2023-03-02T18:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-03T11:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:21 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:21.736222+00:00",
+      "path": "raw/bitstamp/usdcusd/1677782400_1677842400.json",
+      "sha256": "8dfba537045bfe3e38a5452f3bf60797e7adb85376f649ec23818cbd0ce0172a",
+      "bytes": 126265
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677902340",
+      "request_window_start_utc": "2023-03-03T11:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-04T04:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:21 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:21.753913+00:00",
+      "path": "raw/bitstamp/usdcusd/1677842400_1677902400.json",
+      "sha256": "373b0086c16509d5f8972dc581caf84c1e5329db5f96478a3f870346c7038630",
+      "bytes": 126283
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1677962340",
+      "request_window_start_utc": "2023-03-04T04:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-04T20:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:27 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:28.051907+00:00",
+      "path": "raw/bitstamp/usdcusd/1677902400_1677962400.json",
+      "sha256": "858cd2c278a57eb75043c4d234130192e1dfdeb5aa0e4df7092925badbb16960",
+      "bytes": 126108
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678022340",
+      "request_window_start_utc": "2023-03-04T20:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-05T13:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:27 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:27.683988+00:00",
+      "path": "raw/bitstamp/usdcusd/1677962400_1678022400.json",
+      "sha256": "ea69ccf3e9f031a37b2a5f4b651cabd9753aeb2a8afa83bf592ab944055233a6",
+      "bytes": 126138
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678082340",
+      "request_window_start_utc": "2023-03-05T13:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-06T06:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:27 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:27.745523+00:00",
+      "path": "raw/bitstamp/usdcusd/1678022400_1678082400.json",
+      "sha256": "581a684a3e809fca0b33a13197130a58c059b650ce0ad8f8062a7c5b87d44196",
+      "bytes": 126120
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678142340",
+      "request_window_start_utc": "2023-03-06T06:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-06T22:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:33 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:33.511341+00:00",
+      "path": "raw/bitstamp/usdcusd/1678082400_1678142400.json",
+      "sha256": "8e30f336f7536f0325a031b721baaa076959b88ec124527b7ba7828c4df7e4da",
+      "bytes": 126253
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678202340",
+      "request_window_start_utc": "2023-03-06T22:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-07T15:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:33 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:33.436675+00:00",
+      "path": "raw/bitstamp/usdcusd/1678142400_1678202400.json",
+      "sha256": "96ae54844832842100d6745fad0343491bf5802483380ebe15c5e363535250e1",
+      "bytes": 126242
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678262340",
+      "request_window_start_utc": "2023-03-07T15:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-08T08:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:33 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:33.383694+00:00",
+      "path": "raw/bitstamp/usdcusd/1678202400_1678262400.json",
+      "sha256": "8ad167c2ca77f3034e132d8dc16705932efe21825eaab3ef67b9cfd41bfd5eb6",
+      "bytes": 126172
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678322340",
+      "request_window_start_utc": "2023-03-08T08:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-09T00:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:38 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:38.735852+00:00",
+      "path": "raw/bitstamp/usdcusd/1678262400_1678322400.json",
+      "sha256": "b1a0935852b0d6e9c9a998c5011527f6dce14dc587805fe2adc88bef76f4d63d",
+      "bytes": 126314
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678382340",
+      "request_window_start_utc": "2023-03-09T00:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-09T17:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:38 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:38.783978+00:00",
+      "path": "raw/bitstamp/usdcusd/1678322400_1678382400.json",
+      "sha256": "16ce78030e7b1a158ad74a85cd3e520adac55d46905c4f70f6dfefcd4be96974",
+      "bytes": 126300
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678442340",
+      "request_window_start_utc": "2023-03-09T17:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-10T10:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:38 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:38.789535+00:00",
+      "path": "raw/bitstamp/usdcusd/1678382400_1678442400.json",
+      "sha256": "94db02e5a4b41326a775dcf2ac160f2fc45be7deaf65dffcdccfe08206b72b32",
+      "bytes": 126313
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678502340",
+      "request_window_start_utc": "2023-03-10T10:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-11T02:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:44 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:44.927016+00:00",
+      "path": "raw/bitstamp/usdcusd/1678442400_1678502400.json",
+      "sha256": "5d9d4621d765887f2c3c2e231474d7cb39c22bf972267eb20c3445cfce948c71",
+      "bytes": 126755
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678562340",
+      "request_window_start_utc": "2023-03-11T02:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-11T19:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:44 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:44.823455+00:00",
+      "path": "raw/bitstamp/usdcusd/1678502400_1678562400.json",
+      "sha256": "b5c121e295b5cb3a8033261a15a3467531bef4c07d2c3f1a7ae2d32ae5668103",
+      "bytes": 128118
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678622340",
+      "request_window_start_utc": "2023-03-11T19:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-12T12:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:44 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:44.787729+00:00",
+      "path": "raw/bitstamp/usdcusd/1678562400_1678622400.json",
+      "sha256": "e716bcca1a41ba0bd8374fdc9b94e591030bf03d01bcd4ba6b92efd84412b743",
+      "bytes": 127581
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678682340",
+      "request_window_start_utc": "2023-03-12T12:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-13T04:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:50 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:50.619230+00:00",
+      "path": "raw/bitstamp/usdcusd/1678622400_1678682400.json",
+      "sha256": "730e91d50d503ea20a4001e673fc9f50419f5d009b61a73f412b0c53d38c66d7",
+      "bytes": 127172
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678742340",
+      "request_window_start_utc": "2023-03-13T04:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-13T21:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:50 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:50.616237+00:00",
+      "path": "raw/bitstamp/usdcusd/1678682400_1678742400.json",
+      "sha256": "8fe35f66d79f55dee300ca3c770f0ac2fb02448a5ff65eb016d059cc0ef0b44f",
+      "bytes": 127390
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678802340",
+      "request_window_start_utc": "2023-03-13T21:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-14T14:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:50 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:50.593483+00:00",
+      "path": "raw/bitstamp/usdcusd/1678742400_1678802400.json",
+      "sha256": "f5d55d4c24fabf509f2b44b2365aed56b4e72cb073e4a927992ec27b8ce609fb",
+      "bytes": 127124
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678862340",
+      "request_window_start_utc": "2023-03-14T14:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-15T06:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:56 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:56.555577+00:00",
+      "path": "raw/bitstamp/usdcusd/1678802400_1678862400.json",
+      "sha256": "cf072cc9636f04626b1025b4dcc916865222f64f80dd9ff16bc891c7e1bc7d82",
+      "bytes": 126646
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678922340",
+      "request_window_start_utc": "2023-03-15T06:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-15T23:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:56 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:56.628650+00:00",
+      "path": "raw/bitstamp/usdcusd/1678862400_1678922400.json",
+      "sha256": "fd73719cd9427acdc9b1da3bad75a293344a69f50e636e0248681b5d1de21999",
+      "bytes": 126815
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1678982340",
+      "request_window_start_utc": "2023-03-15T23:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-16T16:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:35:56 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:35:56.563621+00:00",
+      "path": "raw/bitstamp/usdcusd/1678922400_1678982400.json",
+      "sha256": "6f2a686266b309575fbba08e746e9dabbec4a4932c1b4aa3e61e87962fa09ec7",
+      "bytes": 126587
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679042340",
+      "request_window_start_utc": "2023-03-16T16:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-17T08:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:01 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:02.039514+00:00",
+      "path": "raw/bitstamp/usdcusd/1678982400_1679042400.json",
+      "sha256": "5914efde36351ef135f9953bddddd8e0e84d7fa558470cf09df9692c6de8e5d7",
+      "bytes": 126521
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679102340",
+      "request_window_start_utc": "2023-03-17T08:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-18T01:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:01 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:02.097255+00:00",
+      "path": "raw/bitstamp/usdcusd/1679042400_1679102400.json",
+      "sha256": "b67a5298d3d4a992471c7233ebf702fcba9e29005289e0898cd688653224ec89",
+      "bytes": 126534
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679162340",
+      "request_window_start_utc": "2023-03-18T01:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-18T18:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:01 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:02.035633+00:00",
+      "path": "raw/bitstamp/usdcusd/1679102400_1679162400.json",
+      "sha256": "3c362c466bee466f0557dc07fac4244e8e0988be557303e4ac166b1215998768",
+      "bytes": 126218
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679222340",
+      "request_window_start_utc": "2023-03-18T18:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-19T10:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:07 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:08.047775+00:00",
+      "path": "raw/bitstamp/usdcusd/1679162400_1679222400.json",
+      "sha256": "f1d831730375a00ec560826aee55e0958e017b58d447acd1dea635b786125a3e",
+      "bytes": 126326
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679282340",
+      "request_window_start_utc": "2023-03-19T10:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-20T03:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:07 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:07.995325+00:00",
+      "path": "raw/bitstamp/usdcusd/1679222400_1679282400.json",
+      "sha256": "6812ec46eed189229e0b6326db3af8cd4dc874e4d55030e91067e7f4c326b851",
+      "bytes": 126397
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679342340",
+      "request_window_start_utc": "2023-03-20T03:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-20T20:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:07 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:08.105110+00:00",
+      "path": "raw/bitstamp/usdcusd/1679282400_1679342400.json",
+      "sha256": "3f0d0a95c9966e00c7b7ecaccdd0a89d8247f62f5ab96f84e906bf714c6812f8",
+      "bytes": 126545
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679402340",
+      "request_window_start_utc": "2023-03-20T20:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-21T12:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:13 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:13.943992+00:00",
+      "path": "raw/bitstamp/usdcusd/1679342400_1679402400.json",
+      "sha256": "49ee7f99952d171a5eb2a6dfc89e4b6a45b6923b22de49ffe40813c71c6ea4cd",
+      "bytes": 126601
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679462340",
+      "request_window_start_utc": "2023-03-21T12:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-22T05:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:13 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:14.006725+00:00",
+      "path": "raw/bitstamp/usdcusd/1679402400_1679462400.json",
+      "sha256": "d4beeeb22366f9fa58f6d81c223589201a142fffbcb9ef888d95c686c2c5e9c9",
+      "bytes": 126364
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679522340",
+      "request_window_start_utc": "2023-03-22T05:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-22T22:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:13 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:14.211369+00:00",
+      "path": "raw/bitstamp/usdcusd/1679462400_1679522400.json",
+      "sha256": "154b8bb2c8e031a31b6df7af21ec482ada074c5f973c9c6fcca6c7eb24794056",
+      "bytes": 126501
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679582340",
+      "request_window_start_utc": "2023-03-22T22:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-23T14:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:19 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:19.707368+00:00",
+      "path": "raw/bitstamp/usdcusd/1679522400_1679582400.json",
+      "sha256": "2cb27a407dc0974b1d1e9e37ebb358b9fb6054c32f13f99dec5837350e6ded23",
+      "bytes": 126302
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679642340",
+      "request_window_start_utc": "2023-03-23T14:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-24T07:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:19 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:19.723637+00:00",
+      "path": "raw/bitstamp/usdcusd/1679582400_1679642400.json",
+      "sha256": "91b1fdf4f6e80eea439f59375694fc95b685109c145784eb09e0fad5e8513f6e",
+      "bytes": 126239
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679702340",
+      "request_window_start_utc": "2023-03-24T07:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-25T00:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:19 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:19.703732+00:00",
+      "path": "raw/bitstamp/usdcusd/1679642400_1679702400.json",
+      "sha256": "b0ca7c63c846f6bffc7b1238a616f3a5ac85b657a5ea2f10ee58cd9f555721e4",
+      "bytes": 126291
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679762340",
+      "request_window_start_utc": "2023-03-25T00:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-25T16:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:25 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:25.383406+00:00",
+      "path": "raw/bitstamp/usdcusd/1679702400_1679762400.json",
+      "sha256": "9de8f94c1ead71d183a65e29cc349631e2af5e2b46ba471b1eff8aee59089f72",
+      "bytes": 126141
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679822340",
+      "request_window_start_utc": "2023-03-25T16:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-26T09:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:25 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:25.374705+00:00",
+      "path": "raw/bitstamp/usdcusd/1679762400_1679822400.json",
+      "sha256": "4fea312224d300aa10c199d2ce84ff1a9e804f207137a8d7f8631ab0687de9ab",
+      "bytes": 126103
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679882340",
+      "request_window_start_utc": "2023-03-26T09:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-27T02:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:25 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:25.272196+00:00",
+      "path": "raw/bitstamp/usdcusd/1679822400_1679882400.json",
+      "sha256": "86dfc5e2863659ce6d14bd54baf945816d0dbcc100972b64f16be42d2e4bfe2f",
+      "bytes": 126138
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1679942340",
+      "request_window_start_utc": "2023-03-27T02:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-27T18:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:30 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:30.639404+00:00",
+      "path": "raw/bitstamp/usdcusd/1679882400_1679942400.json",
+      "sha256": "098954420127cb5b2b44cb04bca25a5ae6933c9fde55ef74ad8a81fde62f70ab",
+      "bytes": 126245
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1680002340",
+      "request_window_start_utc": "2023-03-27T18:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-28T11:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:30 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:30.635964+00:00",
+      "path": "raw/bitstamp/usdcusd/1679942400_1680002400.json",
+      "sha256": "7332bef841ce8a79b68ef998f068959e6fdb97edf0927e2f273b12135cf8f25c",
+      "bytes": 126193
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1680062340",
+      "request_window_start_utc": "2023-03-28T11:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-29T04:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:30 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:30.700835+00:00",
+      "path": "raw/bitstamp/usdcusd/1680002400_1680062400.json",
+      "sha256": "d65501221340b59a9e1010cad6ced843865af60dd47c81a989f98858d56cb6b3",
+      "bytes": 126406
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1680122340",
+      "request_window_start_utc": "2023-03-29T04:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-29T20:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:35 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:36.051695+00:00",
+      "path": "raw/bitstamp/usdcusd/1680062400_1680122400.json",
+      "sha256": "d91c7d379c0a0556ed074cf50e9c98a1763ba91ad84aa998b4dc47efc16886e5",
+      "bytes": 126293
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1680182340",
+      "request_window_start_utc": "2023-03-29T20:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-30T13:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:35 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:36.120520+00:00",
+      "path": "raw/bitstamp/usdcusd/1680122400_1680182400.json",
+      "sha256": "a4407721bc5a4e4f2c26c9b5d03d4478875c55ea7d787fc082e25b5a9829ef06",
+      "bytes": 126244
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1680242340",
+      "request_window_start_utc": "2023-03-30T13:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-31T06:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:35 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:36.063381+00:00",
+      "path": "raw/bitstamp/usdcusd/1680182400_1680242400.json",
+      "sha256": "20437ccd293d2c82163efefeb9d300e48572a5e219cea30cf8ba5a79e3c86db2",
+      "bytes": 126268
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=1000&end=1680302340",
+      "request_window_start_utc": "2023-03-31T06:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-31T22:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:41 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:41.963833+00:00",
+      "path": "raw/bitstamp/usdcusd/1680242400_1680302400.json",
+      "sha256": "d63b1bbd4f921d5107bade48360dc260fefa5e50ff71f4f97956c60a9bd05540",
+      "bytes": 126377
+    },
+    {
+      "pair": "usdcusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdcusd/?step=60&limit=80&end=1680307140",
+      "request_window_start_utc": "2023-03-31T22:40:00Z",
+      "request_window_end_exclusive_utc": "2023-04-01T00:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 80,
+      "response_rows": 80,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:41 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:41.786981+00:00",
+      "path": "raw/bitstamp/usdcusd/1680302400_1680307200.json",
+      "sha256": "3f75c9107853cf57ae02de65a90744895b1423ba2f8b7e0657b716aae60889da",
+      "bytes": 10128
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677602340",
+      "request_window_start_utc": "2023-02-28T00:00:00Z",
+      "request_window_end_exclusive_utc": "2023-02-28T16:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:41 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:41.910338+00:00",
+      "path": "raw/bitstamp/usdtusd/1677542400_1677602400.json",
+      "sha256": "c00065b540f94601a601f96cacd4ffe78d5d9a669a08e4fe21ff4ca3ae8540bd",
+      "bytes": 126452
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677662340",
+      "request_window_start_utc": "2023-02-28T16:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-01T09:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:47 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:47.479516+00:00",
+      "path": "raw/bitstamp/usdtusd/1677602400_1677662400.json",
+      "sha256": "b25268a0cdfaf385fab8fe6d857a3d6309aa0ad0d51db8d2aa70400da276789e",
+      "bytes": 126512
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677722340",
+      "request_window_start_utc": "2023-03-01T09:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-02T02:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:47 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:47.471959+00:00",
+      "path": "raw/bitstamp/usdtusd/1677662400_1677722400.json",
+      "sha256": "d4ed59df7db8f703a7acb3455883f99e71a1006e38b668efdff2a76e67a786fa",
+      "bytes": 126679
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677782340",
+      "request_window_start_utc": "2023-03-02T02:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-02T18:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:47 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:47.467662+00:00",
+      "path": "raw/bitstamp/usdtusd/1677722400_1677782400.json",
+      "sha256": "1688083a66d6f4a992eb7d56dbe9a877c0dd2cfebc3fac2d39bf112a9769da80",
+      "bytes": 126789
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677842340",
+      "request_window_start_utc": "2023-03-02T18:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-03T11:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:53 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:53.175858+00:00",
+      "path": "raw/bitstamp/usdtusd/1677782400_1677842400.json",
+      "sha256": "e734851ee8d5ac74240657e6625d472a98b6adb22628450345c5fefbe59057db",
+      "bytes": 126564
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677902340",
+      "request_window_start_utc": "2023-03-03T11:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-04T04:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:53 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:53.135661+00:00",
+      "path": "raw/bitstamp/usdtusd/1677842400_1677902400.json",
+      "sha256": "60c6f27f57b8b1a6c938bce53ce6496fb118edeb5b6dfb5576cdb62c9bbca28e",
+      "bytes": 126477
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1677962340",
+      "request_window_start_utc": "2023-03-04T04:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-04T20:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:53 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:53.177162+00:00",
+      "path": "raw/bitstamp/usdtusd/1677902400_1677962400.json",
+      "sha256": "7e6a6fc386a319ec4228c99958a6c6eeff13498d21f2cdc0dad1e54c26abd27d",
+      "bytes": 126233
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678022340",
+      "request_window_start_utc": "2023-03-04T20:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-05T13:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:58 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:58.648716+00:00",
+      "path": "raw/bitstamp/usdtusd/1677962400_1678022400.json",
+      "sha256": "235bf6133090816086bef53df23e0c13cc9dc7e52a4d49bebeb3a96027cb5003",
+      "bytes": 126225
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678082340",
+      "request_window_start_utc": "2023-03-05T13:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-06T06:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:58 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:58.701502+00:00",
+      "path": "raw/bitstamp/usdtusd/1678022400_1678082400.json",
+      "sha256": "20efa996fa62c72c796188cadc6fa6e40ece22bf4c2d0516551909eb23693736",
+      "bytes": 126353
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678142340",
+      "request_window_start_utc": "2023-03-06T06:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-06T22:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:36:58 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:36:58.944314+00:00",
+      "path": "raw/bitstamp/usdtusd/1678082400_1678142400.json",
+      "sha256": "c4cb75c231773c68c6d5b69c3e3eb2e87852a4d26252ead058b3b9523eebaac1",
+      "bytes": 126570
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678202340",
+      "request_window_start_utc": "2023-03-06T22:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-07T15:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:04 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:04.212449+00:00",
+      "path": "raw/bitstamp/usdtusd/1678142400_1678202400.json",
+      "sha256": "a96ea1ef4669ec065252c6e9d8efee3514d8e5b7b6dde92ee85e2919ab5da43e",
+      "bytes": 126658
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678262340",
+      "request_window_start_utc": "2023-03-07T15:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-08T08:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:04 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:04.207780+00:00",
+      "path": "raw/bitstamp/usdtusd/1678202400_1678262400.json",
+      "sha256": "7d0d0e9808e10726e17856e1dfa8cc7c7a3c38dd1aa4df3dddd99f4af7d250d7",
+      "bytes": 126538
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678322340",
+      "request_window_start_utc": "2023-03-08T08:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-09T00:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:04 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:04.157772+00:00",
+      "path": "raw/bitstamp/usdtusd/1678262400_1678322400.json",
+      "sha256": "6b12aff34ea077369df9c136f39a6152033c91842007fc04344f6d2fab293e7d",
+      "bytes": 126655
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678382340",
+      "request_window_start_utc": "2023-03-09T00:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-09T17:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:10 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:10.339797+00:00",
+      "path": "raw/bitstamp/usdtusd/1678322400_1678382400.json",
+      "sha256": "8a161337ea1e413e988e0fee8e75a57feb0ab32fb1a03ec11a5ecd3c91540461",
+      "bytes": 126493
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678442340",
+      "request_window_start_utc": "2023-03-09T17:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-10T10:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:10 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:10.347300+00:00",
+      "path": "raw/bitstamp/usdtusd/1678382400_1678442400.json",
+      "sha256": "9a3a4cd3220ebc093a18ee10f5a6516785730b5c521b9c56113e8aa9710e1b03",
+      "bytes": 126838
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678502340",
+      "request_window_start_utc": "2023-03-10T10:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-11T02:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:10 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:10.343755+00:00",
+      "path": "raw/bitstamp/usdtusd/1678442400_1678502400.json",
+      "sha256": "a3ab5b9fb39e5d5c85bd4f26aca9c7ee11f15cf3ee69ac26c1bd2b24137abd82",
+      "bytes": 126882
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678562340",
+      "request_window_start_utc": "2023-03-11T02:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-11T19:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:15 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:15.605196+00:00",
+      "path": "raw/bitstamp/usdtusd/1678502400_1678562400.json",
+      "sha256": "4f02c32bb945a4056d2fc61c325911081b76c1dcc083b231089c3a8d8be6e821",
+      "bytes": 127466
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678622340",
+      "request_window_start_utc": "2023-03-11T19:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-12T12:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:15 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:15.595739+00:00",
+      "path": "raw/bitstamp/usdtusd/1678562400_1678622400.json",
+      "sha256": "ede5058a54c326433f6e9e6478ad322d3084ebf92db95dd7747773276099e6bb",
+      "bytes": 126527
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678682340",
+      "request_window_start_utc": "2023-03-12T12:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-13T04:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:15 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:15.603540+00:00",
+      "path": "raw/bitstamp/usdtusd/1678622400_1678682400.json",
+      "sha256": "606b975df0aac34bdab53f578450352f39ad491c0536a9f343167baaf90c3158",
+      "bytes": 127152
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678742340",
+      "request_window_start_utc": "2023-03-13T04:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-13T21:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:22 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:22.435298+00:00",
+      "path": "raw/bitstamp/usdtusd/1678682400_1678742400.json",
+      "sha256": "8b077554ba669136bb54c595f5e2fbe0540f1d9a96321d030dc87b7fe46dd465",
+      "bytes": 127847
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678802340",
+      "request_window_start_utc": "2023-03-13T21:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-14T14:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:22 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:22.376875+00:00",
+      "path": "raw/bitstamp/usdtusd/1678742400_1678802400.json",
+      "sha256": "ebb3b1df11094f267c275149040b628ef3c5f63f3aeb9b52e17cf634e80dae2a",
+      "bytes": 127432
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678862340",
+      "request_window_start_utc": "2023-03-14T14:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-15T06:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:22 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:22.423550+00:00",
+      "path": "raw/bitstamp/usdtusd/1678802400_1678862400.json",
+      "sha256": "c081fee7d2139693ebb4e9c87916f4bd037076e8fdf56adf4d6f97de34744af0",
+      "bytes": 127490
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678922340",
+      "request_window_start_utc": "2023-03-15T06:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-15T23:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:27 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:27.875583+00:00",
+      "path": "raw/bitstamp/usdtusd/1678862400_1678922400.json",
+      "sha256": "619ff9d3390bd1be473e0a520e7f3977094c7acc4ba069d07d7cbacde0ed03fb",
+      "bytes": 127067
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1678982340",
+      "request_window_start_utc": "2023-03-15T23:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-16T16:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:27 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:27.876741+00:00",
+      "path": "raw/bitstamp/usdtusd/1678922400_1678982400.json",
+      "sha256": "410c5a898838e52e44b8ca5c8f0f2273bf9068d0a42e342a164076d601280dff",
+      "bytes": 126599
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679042340",
+      "request_window_start_utc": "2023-03-16T16:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-17T08:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:27 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:27.871960+00:00",
+      "path": "raw/bitstamp/usdtusd/1678982400_1679042400.json",
+      "sha256": "376daf7a164d15b1fcc924547323430986ff00c5b9ce3d575f3d3e8ba3753241",
+      "bytes": 126663
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679102340",
+      "request_window_start_utc": "2023-03-17T08:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-18T01:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:33 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:33.298910+00:00",
+      "path": "raw/bitstamp/usdtusd/1679042400_1679102400.json",
+      "sha256": "d72549e3f73aca07c425d0b0d5d992bdcdb14d7e7e9799557936ff15ed8593ac",
+      "bytes": 126757
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679162340",
+      "request_window_start_utc": "2023-03-18T01:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-18T18:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:33 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:33.297141+00:00",
+      "path": "raw/bitstamp/usdtusd/1679102400_1679162400.json",
+      "sha256": "610854bd4ac92fa9b38a033e25d755998bf3a6229237195558dd954d58bb5d10",
+      "bytes": 126321
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679222340",
+      "request_window_start_utc": "2023-03-18T18:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-19T10:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:33 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:33.295919+00:00",
+      "path": "raw/bitstamp/usdtusd/1679162400_1679222400.json",
+      "sha256": "44f3ba8fee8c8e27f20a1dc1d06c36cf8c66083ccc743299c4d2231458ac43c0",
+      "bytes": 126277
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679282340",
+      "request_window_start_utc": "2023-03-19T10:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-20T03:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:39 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:39.255781+00:00",
+      "path": "raw/bitstamp/usdtusd/1679222400_1679282400.json",
+      "sha256": "fee91211e3e6a395dc9f89a53b73fbbf7113d4220b186765a811fea3c1889881",
+      "bytes": 126443
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679342340",
+      "request_window_start_utc": "2023-03-20T03:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-20T20:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:39 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:39.223984+00:00",
+      "path": "raw/bitstamp/usdtusd/1679282400_1679342400.json",
+      "sha256": "a308faea63df548a14c68aa2ad0e21b275c063fd8f503b6492aae45f0f8d294d",
+      "bytes": 127025
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679402340",
+      "request_window_start_utc": "2023-03-20T20:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-21T12:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:39 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:39.239861+00:00",
+      "path": "raw/bitstamp/usdtusd/1679342400_1679402400.json",
+      "sha256": "fbd1d1d5dc4e4961d22df9811a028fa958f977a305e7c7b46cf1bc294dbd2386",
+      "bytes": 126442
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679462340",
+      "request_window_start_utc": "2023-03-21T12:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-22T05:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:44 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:44.543808+00:00",
+      "path": "raw/bitstamp/usdtusd/1679402400_1679462400.json",
+      "sha256": "ce4524e029d4db54f353194aba4708ea56197109d7ab7d23c7f502cd94b53e0b",
+      "bytes": 126788
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679522340",
+      "request_window_start_utc": "2023-03-22T05:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-22T22:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:44 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:45.106856+00:00",
+      "path": "raw/bitstamp/usdtusd/1679462400_1679522400.json",
+      "sha256": "b4b3ae47a3f6603b309351209c6b50e493de3748e9d703abf5589cc464610cdf",
+      "bytes": 126781
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679582340",
+      "request_window_start_utc": "2023-03-22T22:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-23T14:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:44 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:44.579959+00:00",
+      "path": "raw/bitstamp/usdtusd/1679522400_1679582400.json",
+      "sha256": "52a5e39df2bf758e2e30f4154cf402c780495b2b634d54b20df0aa912fee6de4",
+      "bytes": 126736
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679642340",
+      "request_window_start_utc": "2023-03-23T14:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-24T07:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:50 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:50.526455+00:00",
+      "path": "raw/bitstamp/usdtusd/1679582400_1679642400.json",
+      "sha256": "22bb903dba2a78e401464b61b5637534a174ffb7115921e53d92f0e52f25199b",
+      "bytes": 126799
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679702340",
+      "request_window_start_utc": "2023-03-24T07:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-25T00:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:50 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:50.443652+00:00",
+      "path": "raw/bitstamp/usdtusd/1679642400_1679702400.json",
+      "sha256": "f7b8b8207137fdcee17617864a1e558dabac4f9518546c2db0122d5764bcc5ac",
+      "bytes": 127034
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679762340",
+      "request_window_start_utc": "2023-03-25T00:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-25T16:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:50 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:50.451839+00:00",
+      "path": "raw/bitstamp/usdtusd/1679702400_1679762400.json",
+      "sha256": "5039df707bc6bf1f7591be07d48bbb615b4c44a3a370e4a974f34afe8f57ef05",
+      "bytes": 126310
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679822340",
+      "request_window_start_utc": "2023-03-25T16:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-26T09:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:56 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:56.131364+00:00",
+      "path": "raw/bitstamp/usdtusd/1679762400_1679822400.json",
+      "sha256": "a20263282a6b7f4ad1499b1bce0da442e98300e19a884ec28e0ff1bc5ff689ab",
+      "bytes": 126341
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679882340",
+      "request_window_start_utc": "2023-03-26T09:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-27T02:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:56 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:56.132537+00:00",
+      "path": "raw/bitstamp/usdtusd/1679822400_1679882400.json",
+      "sha256": "6ee5f7ab2e116f25134d28192ba50629287923f9651517dd52064127d2bf5c7d",
+      "bytes": 126235
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1679942340",
+      "request_window_start_utc": "2023-03-27T02:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-27T18:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:37:56 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:37:56.127708+00:00",
+      "path": "raw/bitstamp/usdtusd/1679882400_1679942400.json",
+      "sha256": "9a66ee09b58a75b29970ef0f2def7d41956b040613b280ee67bcb7829cd5f4b6",
+      "bytes": 126713
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1680002340",
+      "request_window_start_utc": "2023-03-27T18:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-28T11:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:01 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:01.559847+00:00",
+      "path": "raw/bitstamp/usdtusd/1679942400_1680002400.json",
+      "sha256": "224539ebaa20d942830cd67e499346adc2f9c59e2fbac842d0b8f3b2b597ed3b",
+      "bytes": 126630
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1680062340",
+      "request_window_start_utc": "2023-03-28T11:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-29T04:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:01 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:01.567376+00:00",
+      "path": "raw/bitstamp/usdtusd/1680002400_1680062400.json",
+      "sha256": "8f50ad891ba722eeb2af2f8f226b1c369995eb93b55202cc8702635a6a5d4329",
+      "bytes": 127059
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1680122340",
+      "request_window_start_utc": "2023-03-29T04:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-29T20:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:01 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:01.515837+00:00",
+      "path": "raw/bitstamp/usdtusd/1680062400_1680122400.json",
+      "sha256": "8b6d5d7bc9d24e4bdd20f8c91382fcac3459492683f0683c518acafba0cc8b1d",
+      "bytes": 126889
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1680182340",
+      "request_window_start_utc": "2023-03-29T20:40:00Z",
+      "request_window_end_exclusive_utc": "2023-03-30T13:20:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:06 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:07.154450+00:00",
+      "path": "raw/bitstamp/usdtusd/1680122400_1680182400.json",
+      "sha256": "1908cc61a7646f862c7c941706fe2a5d924cdce152916c916b3ec201a48171e8",
+      "bytes": 126624
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1680242340",
+      "request_window_start_utc": "2023-03-30T13:20:00Z",
+      "request_window_end_exclusive_utc": "2023-03-31T06:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:07 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:07.116850+00:00",
+      "path": "raw/bitstamp/usdtusd/1680182400_1680242400.json",
+      "sha256": "dab6130e14e8b2947691ff7060e5a11d64bd523330704855771d357b34580ac0",
+      "bytes": 126749
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=1000&end=1680302340",
+      "request_window_start_utc": "2023-03-31T06:00:00Z",
+      "request_window_end_exclusive_utc": "2023-03-31T22:40:00Z",
+      "step_seconds": 60,
+      "requested_rows": 1000,
+      "response_rows": 1000,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:07 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:07.123515+00:00",
+      "path": "raw/bitstamp/usdtusd/1680242400_1680302400.json",
+      "sha256": "9556e14d9ccf1e15645b81f60c922ba4d8ad0d45bac19cd6204b47f3af7f5fa7",
+      "bytes": 126918
+    },
+    {
+      "pair": "usdtusd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/usdtusd/?step=60&limit=80&end=1680307140",
+      "request_window_start_utc": "2023-03-31T22:40:00Z",
+      "request_window_end_exclusive_utc": "2023-04-01T00:00:00Z",
+      "step_seconds": 60,
+      "requested_rows": 80,
+      "response_rows": 80,
+      "http_status": 200,
+      "http_headers": {
+        "Date": "Thu, 26 Nov 2026 16:38:12 GMT",
+        "Content-Type": "application/json"
+      },
+      "retrieved_at_utc": "2026-11-26T16:38:12.731190+00:00",
+      "path": "raw/bitstamp/usdtusd/1680302400_1680307200.json",
+      "sha256": "a6d7d4b86a4c74166fee6fac07fc5f203eb3bcd21c741d94a9672e3e810e389f",
+      "bytes": 10149
+    }
+  ],
+  "note": "Exact JSON responses retained. Zero-volume candles are retained and flagged during cleaning."
+}

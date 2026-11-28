@@ -1,0 +1,24 @@
+{
+  "evaluation_id": "eval_v1",
+  "backend": "python",
+  "clock_mode": "scenario_clock",
+  "design_lock": {
+    "config_hash": "d53128b9d91059335843ff81de05666838b662338bbf3b659fff01bbe3d8f12b",
+    "jobs_hash": "c7ef7a76f3b7645e9f72cfd2f06677b1a63c682f453507a90913ccf320a0cbd0",
+    "job_count": 4140,
+    "locked_at_utc": "2026-11-26T13:53:24.668370+00:00"
+  },
+  "runs_completed": 4140,
+  "failures": [],
+  "elapsed_seconds": 3568.4391949,
+  "workers": 14,
+  "python": "3.13.14",
+  "numpy": "2.3.5",
+  "trajectories_saved_for_seeds": [
+    0,
+    1,
+    2
+  ],
+  "trajectory_note": "summary metrics are stored for every run; full trajectories/actions for the listed seeds. Every run is reproducible from config, seed and tape hash.",
+  "created_at_utc": "2026-11-26T14:52:53.779206+00:00"
+}

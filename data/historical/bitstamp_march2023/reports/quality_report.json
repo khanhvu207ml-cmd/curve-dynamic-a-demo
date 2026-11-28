@@ -1,0 +1,95 @@
+{
+  "dataset_id": "bitstamp_usdc_usdt_usd_1m_march2023_v1",
+  "exchange": "Bitstamp",
+  "step_seconds": 60,
+  "month_bar_open_start_utc": "2023-03-01T00:00:00Z",
+  "month_bar_open_end_exclusive_utc": "2023-04-01T00:00:00Z",
+  "expected_month_rows": 44640,
+  "price_field": "close",
+  "availability_rule": "source candle timestamp treated as bar open; close becomes available at timestamp + 60 seconds",
+  "local_gap_fill": "none",
+  "interpolation": "none",
+  "pairs": {
+    "usdcusd": {
+      "raw_unique_rows_including_feb28": 46080,
+      "month_rows": 44640,
+      "duplicate_rows": 0,
+      "invalid_rows": 0,
+      "missing_minutes": 0,
+      "missing_time_utc": [],
+      "zero_volume_minutes": 37062,
+      "zero_volume_percent": 83.0242,
+      "max_consecutive_zero_volume_minutes": 266,
+      "close": {
+        "min": "0.81029",
+        "min_time_utc": "2023-03-11T07:18:00Z",
+        "max": "1.00180",
+        "max_time_utc": "2023-03-22T00:34:00Z"
+      },
+      "intrabar_low": "0.80526"
+    },
+    "usdtusd": {
+      "raw_unique_rows_including_feb28": 46080,
+      "month_rows": 44640,
+      "duplicate_rows": 0,
+      "invalid_rows": 0,
+      "missing_minutes": 0,
+      "missing_time_utc": [],
+      "zero_volume_minutes": 32145,
+      "zero_volume_percent": 72.0094,
+      "max_consecutive_zero_volume_minutes": 113,
+      "close": {
+        "min": "0.99555",
+        "min_time_utc": "2023-03-06T14:23:00Z",
+        "max": "1.04755",
+        "max_time_utc": "2023-03-13T17:08:00Z"
+      },
+      "intrabar_low": "0.98093"
+    }
+  },
+  "paired_missing_minutes": 0,
+  "q": {
+    "min": "0.805721558761820477",
+    "min_time_utc": "2023-03-11T07:18:00Z",
+    "max": "1.004419667520466074",
+    "max_time_utc": "2023-03-06T14:23:00Z"
+  },
+  "event_window": {
+    "start_utc": "2023-03-09T00:00:00Z",
+    "end_exclusive_utc": "2023-03-16T00:00:00Z",
+    "expected_rows": 10080,
+    "actual_rows": 10080,
+    "missing_price_rows": 0,
+    "warmup_rows": 5,
+    "local_gap_fill": "none",
+    "price_usdc_usd": {
+      "min": "0.81029",
+      "min_time_utc": "2023-03-11T07:18:00Z",
+      "max": "1.00003",
+      "max_time_utc": "2023-03-10T15:29:00Z"
+    },
+    "price_usdt_usd": {
+      "min": "0.99819",
+      "min_time_utc": "2023-03-09T16:00:00Z",
+      "max": "1.04755",
+      "max_time_utc": "2023-03-13T17:08:00Z"
+    },
+    "q": {
+      "min": "0.805721558761820477",
+      "min_time_utc": "2023-03-11T07:18:00Z",
+      "max": "1.001753173243570863",
+      "max_time_utc": "2023-03-09T16:00:00Z"
+    },
+    "usdc_zero_volume_minutes": 6607,
+    "usdc_max_minutes_since_positive_volume": 105,
+    "usdc_rows_age_above_5m": 2663,
+    "usdt_zero_volume_minutes": 6104,
+    "usdt_max_minutes_since_positive_volume": 67,
+    "usdt_rows_age_above_5m": 1832
+  },
+  "ready_as_minute_close_input": true,
+  "coverage_status": "COMPLETE_NATIVE_1M_GRID",
+  "research_scope": "Observed venue-specific Bitstamp spot closes; not a consolidated market index and not Curve transaction data.",
+  "extreme_prints_note": "USDC minimum minute close 0.81029 USD and USDT maximum minute close 1.04755 USD are retained exactly as returned by Bitstamp. See cross_venue_spot_checks.json; two Kraken checks are diagnostics only.",
+  "interpretation": "Minute OHLC closes from one exchange. Zero-volume bars are source-provided prices; age is a volume-based proxy. These are not independent fresh trades each minute or Curve pool observations."
+}

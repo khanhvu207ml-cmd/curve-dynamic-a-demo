@@ -1,0 +1,32 @@
+{
+  "scope": "two targeted cross-venue diagnostics; not an unbiased sample and not a complete Kraken monthly series",
+  "purpose": "Show that extreme prints can be venue-specific; original Bitstamp prices retained",
+  "checks": [
+    {
+      "pair": "USDCUSD",
+      "bar_open_time_utc": "2023-03-11T07:17:00Z",
+      "bitstamp_close_usd": "0.81029",
+      "kraken_target_minute_trades": 207,
+      "kraken_open_usd": "0.88010000",
+      "kraken_high_usd": "0.88900000",
+      "kraken_low_usd": "0.88000000",
+      "kraken_close_usd": "0.88000000",
+      "kraken_volume": "1041305.00702521",
+      "raw_path": "raw/kraken_spot_checks/USDCUSD_1678519020.json",
+      "sha256": "56e36c8ad8ab6da64b5970e9aeea6b6e54ac0822ab09044d180be98046ecc409"
+    },
+    {
+      "pair": "USDTUSD",
+      "bar_open_time_utc": "2023-03-13T17:07:00Z",
+      "bitstamp_close_usd": "1.04755",
+      "kraken_target_minute_trades": 123,
+      "kraken_open_usd": "1.00400000",
+      "kraken_high_usd": "1.00400000",
+      "kraken_low_usd": "1.00350000",
+      "kraken_close_usd": "1.00380000",
+      "kraken_volume": "2619169.01383441",
+      "raw_path": "raw/kraken_spot_checks/USDTUSD_1678727220.json",
+      "sha256": "281ba4b3de212d1fea96302e9facefb6addee3243cad99872bfa14678dee3678"
+    }
+  ]
+}

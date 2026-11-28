@@ -1,0 +1,234 @@
+{
+  "files": [
+    {
+      "path": "curve_abm\\__init__.py",
+      "sha256": "eb09c425a6173fa594d323ab312ddeb4051f15c448d30af14fdf1b8de57eca96"
+    },
+    {
+      "path": "curve_abm\\deploy.py",
+      "sha256": "6b71765ffa329f9077027f604a1bd0bff7ee62a36582db4359e626096330f2ea"
+    },
+    {
+      "path": "curve_abm\\engine.py",
+      "sha256": "0b85791779850c73009882414bd13f50e52a7e4a4ad1e0c78b49056d49d51f15"
+    },
+    {
+      "path": "curve_abm\\evm.py",
+      "sha256": "80d989c8ae404e93c6d444200bc551ef844827d672b5646658e3dd321b3cf983"
+    },
+    {
+      "path": "curve_abm\\journal.py",
+      "sha256": "66676f83a902e5698282c40ba50f3ac6c866a0420a010d668eb28823e3183f9b"
+    },
+    {
+      "path": "curve_abm\\math_int.py",
+      "sha256": "c65fc4a7a590610d17b2ea9abf5c5ca79b508b2162fa2a0c501800a103851742"
+    },
+    {
+      "path": "curve_abm\\policy.py",
+      "sha256": "cb3319ac5e7761a7d953dbf417f32a720877042260de68d9500d8881bf2ea3cd"
+    },
+    {
+      "path": "curve_abm\\reference_decimal.py",
+      "sha256": "70b132cc6584fccdc90ee154a2d575b559699e5ee583788e424fd3c6b8e66ef3"
+    },
+    {
+      "path": "curve_abm\\scenario.py",
+      "sha256": "caa3740482fabc7d3524b8aaa727b849831cfabe693b1ddd9ee8be6d28100efa"
+    },
+    {
+      "path": "curve_abm\\statistics.py",
+      "sha256": "dd9bc1ea57bf9ae57b05f7fc9b02b647406b418be48ec987b784c4df4e3f3d7b"
+    },
+    {
+      "path": "curve_abm\\windows.py",
+      "sha256": "367842e71d7e56896d21e453a760a1c60df17d06750d7cabd0c53de073b67238"
+    },
+    {
+      "path": "contracts\\DynamicAController.sol",
+      "sha256": "725373d7e0c49095f38de6fb19ab86fd38b1c441ac9246191464b90c44f2f6f0"
+    },
+    {
+      "path": "contracts\\ExternalMarketMock.sol",
+      "sha256": "4f940a128b81ae11e86b3a87fe43e1d149769c7e43de67c7e9787df0426d606a"
+    },
+    {
+      "path": "contracts\\interfaces\\IResearchPool.sol",
+      "sha256": "15d12964d7e5629c9f51cf1a5d6c439fce0973a7a1743df081cb76d262f36e84"
+    },
+    {
+      "path": "contracts\\MockStablecoin.sol",
+      "sha256": "8a32311359f359dc0a301f5c24e060fe0e152b0529ebb7923e6dc99a3ad97b55"
+    },
+    {
+      "path": "contracts\\ResearchMath.sol",
+      "sha256": "574c56d990740cc84e764431963dd828de51991e3e43123603cb9a7156f2456c"
+    },
+    {
+      "path": "contracts\\ResearchPool.sol",
+      "sha256": "d597fa9347f3dc020ca0540ccf2f4a3953c20afc9c7127be343c3aafff6e22d0"
+    },
+    {
+      "path": "contracts\\Scenario.sol",
+      "sha256": "8db4c95f26e912442d075d2b0a7fa91c5f46fc2cee12532bf73e68a306f3175d"
+    },
+    {
+      "path": "contracts\\test\\ReentrantToken.sol",
+      "sha256": "6008d06c448b8871819ce3adecc0e45fec88afb43d81c99bc861434299785588"
+    },
+    {
+      "path": "scripts\\compile.cjs",
+      "sha256": "aa9069a30e023f3b1e9a0d71cf004e5dc43a9ac158b174f2dd9064d1bd174891"
+    },
+    {
+      "path": "scripts\\deploy_sepolia.py",
+      "sha256": "3c5a42b6f2686a4dbc56303b36765435907fefb36ce5e6ac272d47b8f9d00728"
+    },
+    {
+      "path": "scripts\\package_release.py",
+      "sha256": "d2f768279a878e654d784ff0a1530cc533f11102d018e86e2b360a0ffad7306a"
+    },
+    {
+      "path": "scripts\\py.cjs",
+      "sha256": "93df82e37e35407b756e4a5bf27f6d622ce4d30ae1c504d31659ae9139a20dee"
+    },
+    {
+      "path": "scripts\\run_evm_smoke.py",
+      "sha256": "f774c0c0ff3a436a9724f29b3ace668fc283141486e64671efcacf52a7f4cf8c"
+    },
+    {
+      "path": "scripts\\run_evm_two_wave.py",
+      "sha256": "fa800e0b94f94bed080eaa19c12ab40abb90fea664dabbaa0ee6b5e1dabf6f0e"
+    },
+    {
+      "path": "scripts\\run_pilot.py",
+      "sha256": "97976d2665d9831f36ff3416e148c3647c2756461033136c5fcce1ff3f5da1e9"
+    },
+    {
+      "path": "scripts\\run_unit_tests.py",
+      "sha256": "4c14e2ed90d27684529293952e47b48c7bbd8e4d2cb9120db7b80dd2a72f5911"
+    },
+    {
+      "path": "scripts\\setup.cjs",
+      "sha256": "95fe25ee938c41b6442a31409a16d0c369ff89d514634af8741fd0400ac82c28"
+    },
+    {
+      "path": "scripts\\summarize_evidence.py",
+      "sha256": "110ecacde81e9f3a02d1a11b0b7135da71ae78604d86589c2dfc066825cfdefb"
+    },
+    {
+      "path": "tests\\test_dashboard.py",
+      "sha256": "3d74a06152f1c5cadeb036918bc95033a2105ff2d35724150e15f38d40abdcb7"
+    },
+    {
+      "path": "tests\\test_engine.py",
+      "sha256": "11bd9ba87dc16da15129dd5a5de916becae54c33f45fe2464a6f5b1d26d8f217"
+    },
+    {
+      "path": "tests\\test_math_policy.py",
+      "sha256": "ddf8e5ddfcf4a0f50ef680882ba44fe9ae47635458b5549d40b94b01637e9c62"
+    },
+    {
+      "path": "tests\\test_statistics.py",
+      "sha256": "2f2ea5035be3c6c3b864e0a2085c4a1884f38485e2f1b179f509f6a2bf094f9e"
+    },
+    {
+      "path": "tests\\test_t1_additions.py",
+      "sha256": "2e068d5e69ab2cf57bd034d154dcf2c110b07f2142aa53e35ae8cff586de98ae"
+    },
+    {
+      "path": "config\\evm_two_wave.json",
+      "sha256": "44536c2bd7b63fda896f275e1299a709190f3e90f3f5731ee729257ac355407b"
+    },
+    {
+      "path": "config\\pilot.json",
+      "sha256": "adecc2da2d037ce722d3125d0383d8956d30e639a2f33a109e4de2220685e132"
+    },
+    {
+      "path": "interfaces\\DynamicAController.json",
+      "sha256": "309b5d4ac94fbf5139e244d533bae5e2cda33c1deb0789883b9e5c52f3b24e2c"
+    },
+    {
+      "path": "interfaces\\IResearchPool.json",
+      "sha256": "e0c9e697e158fa8a1ed24ea51e264372f8fcb3d01fa6395b62b2e8beedae704c"
+    },
+    {
+      "path": "interfaces\\ResearchPool.json",
+      "sha256": "19f00db0415c32f591a84e67496281391ada06717377eafb76c4513a9194049a"
+    },
+    {
+      "path": "interfaces\\ScenarioClock.json",
+      "sha256": "592c7e7d73e450b20a04f75d1bd2a885ee6c68d80a91465546b636148e904cc0"
+    },
+    {
+      "path": "interfaces\\ScenarioOracle.json",
+      "sha256": "41feca87400ae713af26afe007aa78465627448204330050da062fb79c068d4b"
+    },
+    {
+      "path": "app\\__init__.py",
+      "sha256": "d0b1dc2f12a906bd7fd1681e6ea41783e439441aff039bbfa258e9973213c219"
+    },
+    {
+      "path": "app\\data.py",
+      "sha256": "776de4cfa87665d3bbda7ac8781c3b905d9b82604493f7269f971b91ee4f1a25"
+    },
+    {
+      "path": "app\\streamlit_app.py",
+      "sha256": "9c321d7a04b4570658f9f634feb7473efdf9aa10d84353b347906fd6347e33ff"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "d9d8d01276b91ae1e36051c91a377800ce5efae56c3c97e717a9ee84c3bc70ae"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "c6346563e62b90b357177a04671aafe39912bca13c0b580976a42a628cad4850"
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": "e5c323d991503c18788c975744892961fe9fc092f617d31e5f8e2c770c8450d6"
+    },
+    {
+      "path": "requirements-dashboard.txt",
+      "sha256": "9c8fdb12183b70ede8b509407f760cb6b3d5c3209fbd16105fcea3c71e6bb48a"
+    }
+  ],
+  "code_hash": "0ba56bd31d4efbeb2b43bbf73ee9eecc78845fe1fcf279790432a1c67cc76332",
+  "phase": "pilot_only",
+  "backend": "python",
+  "dataset_id": "synthetic_pilot_two_wave_25m_v1",
+  "config_hash": "036f255d72395a867f994cc1e1f376e3d0c3fd8e16988d134b02369a6f5bf22a",
+  "window_lock": {
+    "fork_window_minutes": 240,
+    "tick_seconds": 60,
+    "endpoint_rule": "t_star_plus_H",
+    "metrics": [
+      "window_g_min",
+      "window_g_end",
+      "window_usdt_end"
+    ],
+    "window_hash": "e8238848f4976f1062ca0786f91859ceb20d485146d037aef63026f399d92500"
+  },
+  "run_count": 21,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "python": "3.13.14",
+  "numpy": "2.3.5",
+  "created_at_utc": "2026-11-26T13:45:45.478029+00:00",
+  "elapsed_seconds": 162.38252380000085,
+  "acceptance_checks": {
+    "all_runs_conserve_tokens": true,
+    "all_fork_prefixes_equal": true,
+    "stress_occurs": true,
+    "DA_recovers_in_rebound": true,
+    "DW_waits_through_rebound": true,
+    "DW_eventually_recovers": true,
+    "required_fields_present": true
+  },
+  "DA_first_increase_tick": 250,
+  "DW_first_increase_tick": 610,
+  "held_out": "report_v4_table_4_2 and historical March 2023 prices not evaluated"
+}

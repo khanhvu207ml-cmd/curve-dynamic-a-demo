@@ -1,0 +1,11 @@
+{
+  "network": "sepolia",
+  "expected_chain_id": 11155111,
+  "checked_at_utc": "2026-11-26T13:30:38.652674+00:00",
+  "status": "BLOCKED",
+  "checks": {
+    "env_rpc_url": false,
+    "env_private_key": false
+  },
+  "reason": "SEPOLIA_RPC_URL and/or SEPOLIA_PRIVATE_KEY not set (see .env.example)"
+}

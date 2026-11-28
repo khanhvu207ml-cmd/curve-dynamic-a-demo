@@ -1,0 +1,333 @@
+{
+  "network": "anvil-rehearsal",
+  "chain_id": 31337,
+  "git_commit": "not a git repository; see code_hash",
+  "code_hash": "9c7c26e4471fc75fe75ea6657a78bba5f9af291b33fcbf780bf46e1d1567eedd",
+  "compiler_version": "0.8.30+commit.73712a01.Emscripten.clang",
+  "compiler_settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "viaIR": true,
+    "evmVersion": "cancun",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object"
+        ]
+      }
+    }
+  },
+  "dependency_versions": {
+    "@openzeppelin/contracts": "5.4.0",
+    "solc": "0.8.30",
+    "@foundry-rs/anvil": "1.7.1"
+  },
+  "clock_mode": "scenario_clock",
+  "clock_note": "ScenarioClock is a mock economic clock advanced by the runner; it is not block.timestamp and proves no real-time ramp",
+  "deployer_address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "roles_note": "one test wallet holds all roles here (admin, runner, publisher, keeper, trader); role separation is tested on Anvil (B08)",
+  "contracts": {
+    "MockUSDC": {
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+    },
+    "MockUSDT": {
+      "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+    },
+    "ResearchPool": {
+      "address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "ScenarioClock": {
+      "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9"
+    },
+    "ScenarioOracle": {
+      "address": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9"
+    },
+    "DynamicAController": {
+      "address": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707"
+    }
+  },
+  "runtime_bytecode_hashes": {
+    "MockUSDC": "0xd10cc6783dc7647e274adc119b8374ebe0d8605e7eeac54ea7fe67e6d43637d6",
+    "MockUSDT": "0xd10cc6783dc7647e274adc119b8374ebe0d8605e7eeac54ea7fe67e6d43637d6",
+    "ResearchPool": "0x7a0bd181e1c6a777b8ce41ad6e03391c46e081ec2c6d5e1f4e5669276e827b30",
+    "ScenarioClock": "0x9477b8fbb52650b3c35592833110685b656ef2ee62d3e5e6f7ebb4bec0e1ca1a",
+    "ScenarioOracle": "0x448d7677bcd78ca388f89cba13e4e5a82cc3f32dc60469590e2546dda90e8cfd",
+    "DynamicAController": "0xc49515f4da98fb132f2913554f2a19a3cb07e4954f3ce38d7ab6274369c8c3df"
+  },
+  "config": {
+    "a0": "100000000000000000000",
+    "amin": "5000000000000000000",
+    "on": "20000000000000000",
+    "off": 5000000000000000,
+    "lambda": "40000000000000000000",
+    "up_per_hour": "50000000000000000000",
+    "down_per_hour": "100000000000000000000",
+    "delay": 1,
+    "confirmations": 1,
+    "start_tick": 1,
+    "guard": false,
+    "hold_ticks": 0,
+    "base_fee_raw": 4000000,
+    "admin_share_raw": 0,
+    "offpeg_multiplier_raw": 10000000000,
+    "tick_seconds": 60,
+    "supply_raw": 10000000000000,
+    "liquidity_raw": 1000000000000,
+    "swap_in_raw": 10000000000,
+    "rounds": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "0.9",
+        "1"
+      ]
+    ]
+  },
+  "config_hash": "25095b14ed975d38e2478b6e00ed798a1a88b6533b393d28b32dee4368cce2d5",
+  "deployment_transactions": [
+    {
+      "label": "deploy:MockStablecoin",
+      "transaction_hash": "0xce911f3b119e2278271a758290c5dca81bb77a8fe56d2b170aaf6b9e61a91ca1",
+      "status": "CONFIRMED",
+      "block_number": 1,
+      "gas_used": 506186,
+      "gas_limit": 607423,
+      "effective_gas_price": 2000000000,
+      "contract_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+    },
+    {
+      "label": "deploy:MockStablecoin",
+      "transaction_hash": "0x979ed58d5d6b05dc2d028cc0374a3702dd1cd159932b469395ecc55169174831",
+      "status": "CONFIRMED",
+      "block_number": 2,
+      "gas_used": 506186,
+      "gas_limit": 607423,
+      "effective_gas_price": 1879218217,
+      "contract_address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+    },
+    {
+      "label": "deploy:ResearchPool",
+      "transaction_hash": "0xe55a7783cfbf5d211dc1c4fb09a45d16cf2118cbf34298749ce82ed30e8dcf40",
+      "status": "CONFIRMED",
+      "block_number": 3,
+      "gas_used": 1564766,
+      "gas_limit": 1877719,
+      "effective_gas_price": 1773024673,
+      "contract_address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    {
+      "label": "deploy:ScenarioClock",
+      "transaction_hash": "0x7b00785ccf5c63f42b128f0d5b63a4b26049dd18216daa91bedc9e97ea8553e8",
+      "status": "CONFIRMED",
+      "block_number": 4,
+      "gas_used": 167919,
+      "gas_limit": 201502,
+      "effective_gas_price": 1686476612,
+      "contract_address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9"
+    },
+    {
+      "label": "deploy:ScenarioOracle",
+      "transaction_hash": "0xd4b9f1846f1cbbd97ff9bc0e378bac4934bdb721abf980a9fb7d00098ae0e3b7",
+      "status": "CONFIRMED",
+      "block_number": 5,
+      "gas_used": 385178,
+      "gas_limit": 462213,
+      "effective_gas_price": 1601627640,
+      "contract_address": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9"
+    },
+    {
+      "label": "deploy:DynamicAController",
+      "transaction_hash": "0x6f98db4f966caf956fd382017cc3bf29867ac03f20bed419e80d209f38445e9d",
+      "status": "CONFIRMED",
+      "block_number": 6,
+      "gas_used": 1174090,
+      "gas_limit": 1408908,
+      "effective_gas_price": 1528355300,
+      "contract_address": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707"
+    }
+  ],
+  "smoke_transactions": [
+    {
+      "label": "setController",
+      "transaction_hash": "0x505b4d3bb32ac74f0d5ca9e93f33d882c95cd92c02b1115c0855dd6c639d52f8",
+      "status": "CONFIRMED",
+      "block_number": 7,
+      "gas_used": 44269,
+      "gas_limit": 53122,
+      "effective_gas_price": 1467480360,
+      "contract_address": null
+    },
+    {
+      "label": "approve:USDC",
+      "transaction_hash": "0x9e57ba8b85478ed59bba53941c38e1c048c1f30fbf1d5c0df3af4cf9237ee1c2",
+      "status": "CONFIRMED",
+      "block_number": 8,
+      "gas_used": 46269,
+      "gas_limit": 55522,
+      "effective_gas_price": 1409217773,
+      "contract_address": null
+    },
+    {
+      "label": "approve:USDT",
+      "transaction_hash": "0x36e734ff0d38598637e296932ac69627b3ec9719606a958e8a1793f371f174d2",
+      "status": "CONFIRMED",
+      "block_number": 9,
+      "gas_used": 46269,
+      "gas_limit": 55522,
+      "effective_gas_price": 1358223336,
+      "contract_address": null
+    },
+    {
+      "label": "initializeLiquidity",
+      "transaction_hash": "0x304cd349718c2e83b005c1b85deac2d71e86d2ab1507f52171789e7e49f0b5e1",
+      "status": "CONFIRMED",
+      "block_number": 10,
+      "gas_used": 161785,
+      "gas_limit": 200143,
+      "effective_gas_price": 1313583541,
+      "contract_address": null
+    },
+    {
+      "label": "publishRound:0",
+      "transaction_hash": "0x219573deb70b7b7dc969a12cc1fe074aab8486deb4d69060f02b7672a34288ff",
+      "status": "CONFIRMED",
+      "block_number": 11,
+      "gas_used": 140066,
+      "gas_limit": 168079,
+      "effective_gas_price": 1274808375,
+      "contract_address": null
+    },
+    {
+      "label": "advance:1",
+      "transaction_hash": "0x63027d7a8f188103d1f68b19dd04080d9ff036b58db655621d2e56216e663b29",
+      "status": "CONFIRMED",
+      "block_number": 12,
+      "gas_used": 43451,
+      "gas_limit": 52141,
+      "effective_gas_price": 1240778090,
+      "contract_address": null
+    },
+    {
+      "label": "publishRound:1",
+      "transaction_hash": "0xa02276525a0dec0c8809a621c1b12a4beb3dc69c33a54baa741de54e82fdc222",
+      "status": "CONFIRMED",
+      "block_number": 13,
+      "gas_used": 122966,
+      "gas_limit": 147559,
+      "effective_gas_price": 1210768013,
+      "contract_address": null
+    },
+    {
+      "label": "updatePolicy:1",
+      "transaction_hash": "0x5d2900ea90da434da91a98c69be1166df008facaf9c2bc81110ab7c9ece26b59",
+      "status": "CONFIRMED",
+      "block_number": 14,
+      "gas_used": 137840,
+      "gas_limit": 165408,
+      "effective_gas_price": 1184637989,
+      "contract_address": null
+    },
+    {
+      "label": "advance:2",
+      "transaction_hash": "0xa1d7d648b5ea6242c30adc6f51e3949d532153c7274c4afaf53d24c51b07e832",
+      "status": "CONFIRMED",
+      "block_number": 15,
+      "gas_used": 26351,
+      "gas_limit": 31621,
+      "effective_gas_price": 1161770328,
+      "contract_address": null
+    },
+    {
+      "label": "publishRound:2",
+      "transaction_hash": "0x9ac9bd4bc3d2828462436082b1e487f7616c047cacaec225773cd45ad2a463ad",
+      "status": "CONFIRMED",
+      "block_number": 16,
+      "gas_used": 122966,
+      "gas_limit": 147559,
+      "effective_gas_price": 1141584561,
+      "contract_address": null
+    },
+    {
+      "label": "updatePolicy:2",
+      "transaction_hash": "0x79ab4d442ad594161fe3df1eedc2f2921698ec68041b3cb39b84914239d0883d",
+      "status": "CONFIRMED",
+      "block_number": 17,
+      "gas_used": 162634,
+      "gas_limit": 195160,
+      "effective_gas_price": 1124031575,
+      "contract_address": null
+    },
+    {
+      "label": "swap:0->1",
+      "transaction_hash": "0x7b825c3e052645e2e1c9eca7e2edb455a21c23e8e789b5da48d7fc3b62fcd5f1",
+      "status": "CONFIRMED",
+      "block_number": 18,
+      "gas_used": 132985,
+      "gas_limit": 165565,
+      "effective_gas_price": 1108695727,
+      "contract_address": null
+    },
+    {
+      "label": "swap:1->0",
+      "transaction_hash": "0x5f21b3a4eb2abadbe3234fb1a516e2deeaad2137f31f8dbf194adda75156bd91",
+      "status": "CONFIRMED",
+      "block_number": 19,
+      "gas_used": 118669,
+      "gas_limit": 148386,
+      "effective_gas_price": 1095229219,
+      "contract_address": null
+    }
+  ],
+  "smoke_results": {
+    "policy_tick_1": {
+      "stress": false,
+      "a_after_wad": "100000000000000000000"
+    },
+    "policy_tick_2": {
+      "stress": true,
+      "a_before_wad": "100000000000000000000",
+      "a_after_wad": "98333333333333333334"
+    },
+    "swaps": [
+      {
+        "token_in": 0,
+        "amount_in_raw": 10000000000,
+        "amount_out_raw": 9995494275,
+        "a_wad": 98333333333333333334,
+        "transaction_hash": "0x7b825c3e052645e2e1c9eca7e2edb455a21c23e8e789b5da48d7fc3b62fcd5f1"
+      },
+      {
+        "token_in": 1,
+        "amount_in_raw": 10000000000,
+        "amount_out_raw": 9996505520,
+        "a_wad": 98333333333333333334,
+        "transaction_hash": "0x5f21b3a4eb2abadbe3234fb1a516e2deeaad2137f31f8dbf194adda75156bd91"
+      }
+    ],
+    "final_pool_state": {
+      "lp_reserves_raw": [
+        1000003494480,
+        1000004505725
+      ],
+      "admin_raw": [
+        0,
+        0
+      ],
+      "surplus_raw": [
+        0,
+        0
+      ],
+      "a_wad": "98333333333333333334"
+    },
+    "python_parity": "policy events, quotes and pool state equal the Python integer model"
+  },
+  "total_gas_used": 5610845,
+  "source_verification": "not verified on an explorer; ABI, source, build settings and runtime bytecode hashes are provided for comparison",
+  "note": "local rehearsal of the Sepolia script; addresses and hashes exist only on a throwaway Anvil node"
+}

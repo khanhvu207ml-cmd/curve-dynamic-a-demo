@@ -1,0 +1,943 @@
+{
+ "schema_version": "1.0.0",
+ "phase": "evaluation",
+ "evaluation_id": "eval_v1",
+ "source": "synthetic scenarios from guide §4.2/§4.3 (Bảng 4.2 and variants), declared before any evaluation run; calibration seeds/paths of the pilot are not reused",
+ "base": {
+  "tick_seconds": 60,
+  "warmup_ticks": 5,
+  "warmup_price_usd": [
+   "1",
+   "1"
+  ],
+  "initial_pool_tokens": [
+   "1000000",
+   "1000000"
+  ],
+  "a0": "100",
+  "amin": "5",
+  "base_fee_fraction": "0.0004",
+  "offpeg_multiplier": "5",
+  "admin_share_fraction": "0",
+  "on": "0.02",
+  "off": "0.005",
+  "lambda": "40",
+  "up_per_hour": "50",
+  "down_per_hour": "100",
+  "controller_delay_ticks": 1,
+  "arbitrage_delay_ticks": 1,
+  "retail_delay_ticks": 1,
+  "dw_confirmations": 31,
+  "fork_window_minutes": 240,
+  "retail_count": 20,
+  "retail_start_tokens_each": "100000",
+  "retail_total_intensity_per_minute": "2",
+  "retail_order_median_tokens": "1000",
+  "retail_order_sigma": "0.75",
+  "retail_order_min_tokens": "10",
+  "retail_order_max_tokens": "10000",
+  "retail_max_adverse_cost_fraction": "0.01",
+  "retail_stress_sell_coefficient": "4",
+  "arbitrage_count": 5,
+  "arbitrage_start_tokens_each": "25000",
+  "arbitrage_limit_usdt_each_tick": "10000",
+  "outside_fee_fraction": "0.0001",
+  "cycle_cost_usdt": "0.5",
+  "market_start_tokens_each": "100000000"
+ },
+ "agent_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "mechanisms": [
+  "V2",
+  "CH",
+  "CL",
+  "CF",
+  "DA",
+  "DW",
+  "DA_hold"
+ ],
+ "scenarios": {
+  "two_wave_shallow_p15": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     285,
+     "0.999",
+     "1"
+    ],
+    [
+     315,
+     "0.94",
+     "1.005"
+    ],
+    [
+     360,
+     "0.94",
+     "1.005"
+    ],
+    [
+     480,
+     "0.94",
+     "1.005"
+    ],
+    [
+     660,
+     "1",
+     "1"
+    ],
+    [
+     720,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 15 phút; nhịp hai nông hơn nhịp một; đường cơ sở đúng như Bảng 4.2"
+  },
+  "two_wave_shallow_p10": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     280,
+     "0.999",
+     "1"
+    ],
+    [
+     310,
+     "0.94",
+     "1.005"
+    ],
+    [
+     355,
+     "0.94",
+     "1.005"
+    ],
+    [
+     475,
+     "0.94",
+     "1.005"
+    ],
+    [
+     655,
+     "1",
+     "1"
+    ],
+    [
+     715,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 10 phút; nhịp hai nông hơn nhịp một"
+  },
+  "two_wave_shallow_p30": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     300,
+     "0.999",
+     "1"
+    ],
+    [
+     330,
+     "0.94",
+     "1.005"
+    ],
+    [
+     375,
+     "0.94",
+     "1.005"
+    ],
+    [
+     495,
+     "0.94",
+     "1.005"
+    ],
+    [
+     675,
+     "1",
+     "1"
+    ],
+    [
+     735,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 30 phút; nhịp hai nông hơn nhịp một; CA BIÊN của K=31 và độ trễ"
+  },
+  "two_wave_shallow_p60": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     330,
+     "0.999",
+     "1"
+    ],
+    [
+     360,
+     "0.94",
+     "1.005"
+    ],
+    [
+     405,
+     "0.94",
+     "1.005"
+    ],
+    [
+     525,
+     "0.94",
+     "1.005"
+    ],
+    [
+     705,
+     "1",
+     "1"
+    ],
+    [
+     765,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 60 phút; nhịp hai nông hơn nhịp một"
+  },
+  "two_wave_equal_depth_p15": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     285,
+     "0.999",
+     "1"
+    ],
+    [
+     315,
+     "0.9",
+     "1.01"
+    ],
+    [
+     360,
+     "0.9",
+     "1.01"
+    ],
+    [
+     480,
+     "0.9",
+     "1.01"
+    ],
+    [
+     660,
+     "1",
+     "1"
+    ],
+    [
+     720,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 15 phút; đáy nhịp hai bằng đáy nhịp một theo q (USDC 0.900, USDT 1.010); đường cơ sở đúng như Bảng 4.2"
+  },
+  "two_wave_equal_depth_p10": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     280,
+     "0.999",
+     "1"
+    ],
+    [
+     310,
+     "0.9",
+     "1.01"
+    ],
+    [
+     355,
+     "0.9",
+     "1.01"
+    ],
+    [
+     475,
+     "0.9",
+     "1.01"
+    ],
+    [
+     655,
+     "1",
+     "1"
+    ],
+    [
+     715,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 10 phút; đáy nhịp hai bằng đáy nhịp một theo q (USDC 0.900, USDT 1.010)"
+  },
+  "two_wave_equal_depth_p30": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     300,
+     "0.999",
+     "1"
+    ],
+    [
+     330,
+     "0.9",
+     "1.01"
+    ],
+    [
+     375,
+     "0.9",
+     "1.01"
+    ],
+    [
+     495,
+     "0.9",
+     "1.01"
+    ],
+    [
+     675,
+     "1",
+     "1"
+    ],
+    [
+     735,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 30 phút; đáy nhịp hai bằng đáy nhịp một theo q (USDC 0.900, USDT 1.010); CA BIÊN của K=31 và độ trễ"
+  },
+  "two_wave_equal_depth_p60": {
+   "group": "two_wave",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     330,
+     "0.999",
+     "1"
+    ],
+    [
+     360,
+     "0.9",
+     "1.01"
+    ],
+    [
+     405,
+     "0.9",
+     "1.01"
+    ],
+    [
+     525,
+     "0.9",
+     "1.01"
+    ],
+    [
+     705,
+     "1",
+     "1"
+    ],
+    [
+     765,
+     "1",
+     "1"
+    ]
+   ],
+   "note": "Bảng 4.2, hồi tạm 60 phút; đáy nhịp hai bằng đáy nhịp một theo q (USDC 0.900, USDT 1.010)"
+  },
+  "durable_recovery": {
+   "group": "single_wave",
+   "note": "Nhịp một như Bảng 4.2, sau phút 270 giữ 0.999 rồi hồi về 1; không có nhịp hai",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     480,
+     "0.999",
+     "1"
+    ],
+    [
+     660,
+     "1",
+     "1"
+    ],
+    [
+     720,
+     "1",
+     "1"
+    ]
+   ]
+  },
+  "prolonged_depeg": {
+   "group": "single_wave",
+   "note": "Như Bảng 4.2 nhưng không hồi cuối kỳ: nhịp hai kéo dài đến hết",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.9",
+     "1.01"
+    ],
+    [
+     240,
+     "0.9",
+     "1.01"
+    ],
+    [
+     270,
+     "0.999",
+     "1"
+    ],
+    [
+     285,
+     "0.999",
+     "1"
+    ],
+    [
+     315,
+     "0.94",
+     "1.005"
+    ],
+    [
+     720,
+     "0.94",
+     "1.005"
+    ]
+   ]
+  },
+  "normal": {
+   "group": "control",
+   "note": "Giá giữ neo suốt 720 phút",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     720,
+     "1",
+     "1"
+    ]
+   ]
+  },
+  "both_devalue": {
+   "group": "control",
+   "note": "Hai token cùng mất giá về 0.8 USD, q giữ bằng 1: kiểm tra giới hạn của tín hiệu tỷ giá",
+   "anchors": [
+    [
+     0,
+     "1",
+     "1"
+    ],
+    [
+     60,
+     "1",
+     "1"
+    ],
+    [
+     180,
+     "0.8",
+     "0.8"
+    ],
+    [
+     480,
+     "0.8",
+     "0.8"
+    ],
+    [
+     660,
+     "1",
+     "1"
+    ],
+    [
+     720,
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "blocked_scenarios": {
+  "historical_march_2023": "BLOCKED: chưa có hai chuỗi USDC/USD và USDT/USD tháng 3/2023 với nguồn, dữ liệu thô và provenance"
+ },
+ "sensitivity": [
+  {
+   "group": "arbitrage_capital",
+   "scenario": "prolonged_depeg",
+   "mechanisms": [
+    "CH",
+    "CL",
+    "CF",
+    "DA",
+    "DW"
+   ],
+   "levels": {
+    "capital_x0.2": {
+     "arbitrage_start_tokens_each": "5000"
+    },
+    "capital_x5": {
+     "arbitrage_start_tokens_each": "125000"
+    }
+   },
+   "note": "Tổng vốn arbitrage 0.2 và 5 lần cơ sở, chia đều cho 5 agent; hạn mức/tick giữ nguyên"
+  },
+  {
+   "group": "controller_delay",
+   "scenario": "two_wave_shallow_p30",
+   "mechanisms": [
+    "DA",
+    "DW",
+    "DA_hold"
+   ],
+   "levels": {
+    "ctrl_delay_0": {
+     "controller_delay_ticks": 0
+    },
+    "ctrl_delay_5": {
+     "controller_delay_ticks": 5
+    }
+   },
+   "note": "Giữ độ trễ arbitrage và retail = 1; ca plateau 30 phút là ca biên"
+  },
+  {
+   "group": "arbitrage_delay",
+   "scenario": "two_wave_shallow_p30",
+   "mechanisms": [
+    "CH",
+    "DA",
+    "DW",
+    "DA_hold"
+   ],
+   "levels": {
+    "arb_delay_0": {
+     "arbitrage_delay_ticks": 0
+    },
+    "arb_delay_5": {
+     "arbitrage_delay_ticks": 5
+    }
+   },
+   "note": "Giữ độ trễ controller và retail = 1, nên tape nhu cầu không đổi"
+  },
+  {
+   "group": "up_rate",
+   "scenario": "two_wave_shallow_p15",
+   "mechanisms": [
+    "DA",
+    "DW",
+    "DA_hold"
+   ],
+   "levels": {
+    "up_10": {
+     "up_per_hour": "10"
+    },
+    "up_25": {
+     "up_per_hour": "25"
+    },
+    "up_100": {
+     "up_per_hour": "100"
+    }
+   }
+  },
+  {
+   "group": "up_rate",
+   "scenario": "durable_recovery",
+   "mechanisms": [
+    "DA",
+    "DW",
+    "DA_hold"
+   ],
+   "levels": {
+    "up_10": {
+     "up_per_hour": "10"
+    },
+    "up_25": {
+     "up_per_hour": "25"
+    },
+    "up_100": {
+     "up_per_hour": "100"
+    }
+   }
+  },
+  {
+   "group": "confirmation_K",
+   "scenario": "two_wave_shallow_p30",
+   "mechanisms": [
+    "DA",
+    "DW"
+   ],
+   "levels": {
+    "K11_10min": {
+     "dw_confirmations": 11
+    },
+    "K61_60min": {
+     "dw_confirmations": 61
+    }
+   },
+   "note": "K quy đổi theo thời gian: K=11 chờ 10 phút, K=61 chờ 60 phút ở dt=60s; DA giữ K=1 làm đối chứng"
+  },
+  {
+   "group": "confirmation_K",
+   "scenario": "durable_recovery",
+   "mechanisms": [
+    "DA",
+    "DW"
+   ],
+   "levels": {
+    "K11_10min": {
+     "dw_confirmations": 11
+    },
+    "K61_60min": {
+     "dw_confirmations": 61
+    }
+   }
+  },
+  {
+   "group": "a0_high",
+   "scenario": "two_wave_shallow_p15",
+   "mechanisms": [
+    "CH",
+    "DA",
+    "DW",
+    "DA_hold"
+   ],
+   "levels": {
+    "A0_500": {
+     "a0": "500"
+    }
+   },
+   "note": "A0=500 giữ nguyên tốc độ A/giờ; mức độ nhạy, không phải giá trị đại diện thị trường"
+  }
+ ],
+ "comparisons": {
+  "RQ1": {
+   "treatments": [
+    "DA",
+    "DW",
+    "CF"
+   ],
+   "controls": [
+    "CH",
+    "CL",
+    "V2"
+   ],
+   "extra_pairs": [
+    [
+     "DA",
+     "CF"
+    ],
+    [
+     "DW",
+     "CF"
+    ]
+   ],
+   "metrics": [
+    "g_min",
+    "g_final",
+    "min_usdt",
+    "usdt_end",
+    "lp_fee_revenue_usd",
+    "retail_execution_cost",
+    "retail_fill_rate",
+    "retail_fill_notional_rate"
+   ]
+  },
+  "RQ2": {
+   "treatment": "DA",
+   "control": "DA_hold",
+   "metrics": [
+    "window_g_min",
+    "window_g_end",
+    "window_usdt_end"
+   ]
+  },
+  "RQ3": {
+   "treatment": "DW",
+   "control": "DA",
+   "metrics": [
+    "g_min",
+    "g_final",
+    "min_usdt",
+    "usdt_end",
+    "lp_fee_revenue_usd",
+    "retail_execution_cost",
+    "retail_fill_rate",
+    "retail_fill_notional_rate"
+   ]
+  }
+ },
+ "statistics": {
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20261126,
+  "ci": "percentile 95%",
+  "uncertainty_scope": "agent_randomness_conditional_on_scenario",
+  "unit": "paired agent seed within one scenario/variant"
+ },
+ "save_trajectories_for_seeds": [
+  0,
+  1,
+  2
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "raw_responses_verified": 94,
+  "paired_rows_verified_against_exact_raw_closes": 44640,
+  "full_month_model_rows": 44640,
+  "event_model_rows": 10080,
+  "real_warmup_rows": 5,
+  "checks": [
+    "raw_sha256",
+    "unique_raw_timestamps",
+    "UTC_minute_grid",
+    "close_available_at_bar_end",
+    "independent_USD_pairs",
+    "ratio_integer_pipeline",
+    "no_local_fill_or_interpolation",
+    "model_domain",
+    "warmup_precedes_event"
+  ]
+}

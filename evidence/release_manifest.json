@@ -1,0 +1,268 @@
+{
+  "files": [
+    {
+      "path": "curve_abm\\__init__.py",
+      "sha256": "eb09c425a6173fa594d323ab312ddeb4051f15c448d30af14fdf1b8de57eca96"
+    },
+    {
+      "path": "curve_abm\\deploy.py",
+      "sha256": "be0d107957a4c6211af31f987e3d34061a0e36fa12664854decd9a9d55cb3754"
+    },
+    {
+      "path": "curve_abm\\engine.py",
+      "sha256": "381a8ac3f0389aefaec179011a37e17c1b7360ad3328ad8e839e77731078ca98"
+    },
+    {
+      "path": "curve_abm\\evm.py",
+      "sha256": "80d989c8ae404e93c6d444200bc551ef844827d672b5646658e3dd321b3cf983"
+    },
+    {
+      "path": "curve_abm\\historical.py",
+      "sha256": "e44f119c310f2ab9e986d60930abf856c7b0de77db998dc1d0da7fea6690480d"
+    },
+    {
+      "path": "curve_abm\\journal.py",
+      "sha256": "66676f83a902e5698282c40ba50f3ac6c866a0420a010d668eb28823e3183f9b"
+    },
+    {
+      "path": "curve_abm\\math_int.py",
+      "sha256": "c65fc4a7a590610d17b2ea9abf5c5ca79b508b2162fa2a0c501800a103851742"
+    },
+    {
+      "path": "curve_abm\\policy.py",
+      "sha256": "cb3319ac5e7761a7d953dbf417f32a720877042260de68d9500d8881bf2ea3cd"
+    },
+    {
+      "path": "curve_abm\\reference_decimal.py",
+      "sha256": "70b132cc6584fccdc90ee154a2d575b559699e5ee583788e424fd3c6b8e66ef3"
+    },
+    {
+      "path": "curve_abm\\scenario.py",
+      "sha256": "1a37251e52f1f79e0ba6dce9226de21522a4bdbba483339e5321626175ddf024"
+    },
+    {
+      "path": "curve_abm\\statistics.py",
+      "sha256": "4e763804c61f2a0184374aa1e05213d9fa0913f1a1d66bef4d4eae1a877e91b2"
+    },
+    {
+      "path": "curve_abm\\windows.py",
+      "sha256": "367842e71d7e56896d21e453a760a1c60df17d06750d7cabd0c53de073b67238"
+    },
+    {
+      "path": "contracts\\DynamicAController.sol",
+      "sha256": "725373d7e0c49095f38de6fb19ab86fd38b1c441ac9246191464b90c44f2f6f0"
+    },
+    {
+      "path": "contracts\\ExternalMarketMock.sol",
+      "sha256": "4f940a128b81ae11e86b3a87fe43e1d149769c7e43de67c7e9787df0426d606a"
+    },
+    {
+      "path": "contracts\\interfaces\\IResearchPool.sol",
+      "sha256": "15d12964d7e5629c9f51cf1a5d6c439fce0973a7a1743df081cb76d262f36e84"
+    },
+    {
+      "path": "contracts\\MockStablecoin.sol",
+      "sha256": "8a32311359f359dc0a301f5c24e060fe0e152b0529ebb7923e6dc99a3ad97b55"
+    },
+    {
+      "path": "contracts\\ResearchMath.sol",
+      "sha256": "574c56d990740cc84e764431963dd828de51991e3e43123603cb9a7156f2456c"
+    },
+    {
+      "path": "contracts\\ResearchPool.sol",
+      "sha256": "d597fa9347f3dc020ca0540ccf2f4a3953c20afc9c7127be343c3aafff6e22d0"
+    },
+    {
+      "path": "contracts\\Scenario.sol",
+      "sha256": "8db4c95f26e912442d075d2b0a7fa91c5f46fc2cee12532bf73e68a306f3175d"
+    },
+    {
+      "path": "contracts\\test\\ReentrantToken.sol",
+      "sha256": "6008d06c448b8871819ce3adecc0e45fec88afb43d81c99bc861434299785588"
+    },
+    {
+      "path": "scripts\\compile.cjs",
+      "sha256": "aa9069a30e023f3b1e9a0d71cf004e5dc43a9ac158b174f2dd9064d1bd174891"
+    },
+    {
+      "path": "scripts\\decompose_lp.py",
+      "sha256": "776038e72082c18231eebebd050459cfbf9e677a2c57219f717d99e620e6ba2b"
+    },
+    {
+      "path": "scripts\\deploy_sepolia.py",
+      "sha256": "3c5a42b6f2686a4dbc56303b36765435907fefb36ce5e6ac272d47b8f9d00728"
+    },
+    {
+      "path": "scripts\\package_release.py",
+      "sha256": "808ce8512368382ea888f8d6d1cb261e1c2f33bec5eab4c7b2587cdae2d1bd0e"
+    },
+    {
+      "path": "scripts\\py.cjs",
+      "sha256": "93df82e37e35407b756e4a5bf27f6d622ce4d30ae1c504d31659ae9139a20dee"
+    },
+    {
+      "path": "scripts\\report_evaluation.py",
+      "sha256": "a334a40eb1b2628c2c2bb4841456ac75fcd5a140d8ca10987c6e035839aa658c"
+    },
+    {
+      "path": "scripts\\report_historical.py",
+      "sha256": "fa8cd3a852fb7cfc030d4ddcd2f80bceedb8051f6fa5549b7e46f4fee0b822a0"
+    },
+    {
+      "path": "scripts\\run_evaluation.py",
+      "sha256": "acb7572f022e78c8601cebecd21bbb6c4a26aade2b5f160f07306a6c690e875a"
+    },
+    {
+      "path": "scripts\\run_evm_smoke.py",
+      "sha256": "f774c0c0ff3a436a9724f29b3ace668fc283141486e64671efcacf52a7f4cf8c"
+    },
+    {
+      "path": "scripts\\run_evm_two_wave.py",
+      "sha256": "fa800e0b94f94bed080eaa19c12ab40abb90fea664dabbaa0ee6b5e1dabf6f0e"
+    },
+    {
+      "path": "scripts\\run_historical.py",
+      "sha256": "c2822a7c94d00d9540224433800998047ad65ec1d60cec58b306a68404a86df5"
+    },
+    {
+      "path": "scripts\\run_pilot.py",
+      "sha256": "97976d2665d9831f36ff3416e148c3647c2756461033136c5fcce1ff3f5da1e9"
+    },
+    {
+      "path": "scripts\\run_unit_tests.py",
+      "sha256": "4c14e2ed90d27684529293952e47b48c7bbd8e4d2cb9120db7b80dd2a72f5911"
+    },
+    {
+      "path": "scripts\\setup.cjs",
+      "sha256": "059efc4ea2067642b8972622aac1b2abc887aef2754ccaff851fe38de1350d61"
+    },
+    {
+      "path": "scripts\\summarize_evidence.py",
+      "sha256": "c4b0e977249f2f7c10b3ec485e4a8b88453dae2c139eb576841f3959b2368b04"
+    },
+    {
+      "path": "tests\\test_dashboard.py",
+      "sha256": "b1ef8b1811d51f97df80f244d2f067794432e0ef9211705945ef5e8b3c4f688e"
+    },
+    {
+      "path": "tests\\test_deploy_metadata.py",
+      "sha256": "952c8b495eb3d4d99a258b068345b94545dfb5661ab5295fec56b802126dd7f2"
+    },
+    {
+      "path": "tests\\test_engine.py",
+      "sha256": "11bd9ba87dc16da15129dd5a5de916becae54c33f45fe2464a6f5b1d26d8f217"
+    },
+    {
+      "path": "tests\\test_evaluation_design.py",
+      "sha256": "bfbfe886ab126534ff9594a8d2f7af0a26e26d3fd4b3aa3d668e8f730356cb98"
+    },
+    {
+      "path": "tests\\test_historical.py",
+      "sha256": "cb3f6cd38bbc3aae8dec783df00d85a823c6e914f919b54d785809091f874bba"
+    },
+    {
+      "path": "tests\\test_math_policy.py",
+      "sha256": "ddf8e5ddfcf4a0f50ef680882ba44fe9ae47635458b5549d40b94b01637e9c62"
+    },
+    {
+      "path": "tests\\test_statistics.py",
+      "sha256": "2f2ea5035be3c6c3b864e0a2085c4a1884f38485e2f1b179f509f6a2bf094f9e"
+    },
+    {
+      "path": "tests\\test_t1_additions.py",
+      "sha256": "2e068d5e69ab2cf57bd034d154dcf2c110b07f2142aa53e35ae8cff586de98ae"
+    },
+    {
+      "path": "config\\evaluation.json",
+      "sha256": "0e762c1cd7466b064a3319bc316d49628b6a13380412864791be124a260d7a33"
+    },
+    {
+      "path": "config\\evm_two_wave.json",
+      "sha256": "44536c2bd7b63fda896f275e1299a709190f3e90f3f5731ee729257ac355407b"
+    },
+    {
+      "path": "config\\historical_bitstamp.json",
+      "sha256": "1efe8190452aac7be51e09e9cfd93e18152c400ae630b4fa8ec8e0d435fc7467"
+    },
+    {
+      "path": "config\\pilot.json",
+      "sha256": "adecc2da2d037ce722d3125d0383d8956d30e639a2f33a109e4de2220685e132"
+    },
+    {
+      "path": "interfaces\\DynamicAController.json",
+      "sha256": "309b5d4ac94fbf5139e244d533bae5e2cda33c1deb0789883b9e5c52f3b24e2c"
+    },
+    {
+      "path": "interfaces\\IResearchPool.json",
+      "sha256": "e0c9e697e158fa8a1ed24ea51e264372f8fcb3d01fa6395b62b2e8beedae704c"
+    },
+    {
+      "path": "interfaces\\ResearchPool.json",
+      "sha256": "19f00db0415c32f591a84e67496281391ada06717377eafb76c4513a9194049a"
+    },
+    {
+      "path": "interfaces\\ScenarioClock.json",
+      "sha256": "592c7e7d73e450b20a04f75d1bd2a885ee6c68d80a91465546b636148e904cc0"
+    },
+    {
+      "path": "interfaces\\ScenarioOracle.json",
+      "sha256": "41feca87400ae713af26afe007aa78465627448204330050da062fb79c068d4b"
+    },
+    {
+      "path": "app\\__init__.py",
+      "sha256": "d0b1dc2f12a906bd7fd1681e6ea41783e439441aff039bbfa258e9973213c219"
+    },
+    {
+      "path": "app\\dashboard.css",
+      "sha256": "51959df6de3c0a3e8d3494f8bd2a61f35e60a5eaf1aaac6ccefe32bf6022cf9c"
+    },
+    {
+      "path": "app\\data.py",
+      "sha256": "a0d9bbffb06a9fb15dec02752f54481a6352457193d93af467271d9ad1de6f38"
+    },
+    {
+      "path": "app\\static\\inter-latin.woff2",
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    {
+      "path": "app\\static\\inter-OFL.txt",
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+    },
+    {
+      "path": "app\\static\\inter-vietnamese.woff2",
+      "sha256": "5c66f9e07e90c6d4ac4922cc68d60de26c17b1858e677fb5e603fce3952b3ff2"
+    },
+    {
+      "path": "app\\streamlit_app.py",
+      "sha256": "493c531e6df0b70aa0fcc62c4799193d9d9d51bc72c68fab7ab2c52825e1eeed"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "309a7cb31bde05c2f751039f7365f0d3e5ca7498bf4802ea79629633029d10c2"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "c6346563e62b90b357177a04671aafe39912bca13c0b580976a42a628cad4850"
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": "88eb3949e60d7d15e90776b4a49912cc1bee62ae3ab44462649606d1693f06c4"
+    },
+    {
+      "path": "requirements-dashboard.txt",
+      "sha256": "9c8fdb12183b70ede8b509407f760cb6b3d5c3209fbd16105fcea3c71e6bb48a"
+    }
+  ],
+  "code_hash": "d7f1463a8e7cdefb1ed478ef715a444b968cb7aa78d2d9da4f0415b8ce9cb575",
+  "generated_at_utc": "2026-11-28T15:45:20.286932+00:00",
+  "unit_test_count": 66,
+  "evm_check_groups": 18,
+  "anvil_receipts": 997,
+  "pilot_runs": 21,
+  "T1_fixture_status_counts": {
+    "PASS": 40,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 0
+  }
+}

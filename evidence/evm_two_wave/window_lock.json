@@ -1,0 +1,11 @@
+{
+  "fork_window_minutes": 90,
+  "tick_seconds": 60,
+  "endpoint_rule": "t_star_plus_H",
+  "metrics": [
+    "window_g_min",
+    "window_g_end",
+    "window_usdt_end"
+  ],
+  "window_hash": "78c8970096fdc06dd4ddf37139b71f7fd03d6180f095a754cc2623ad3111ef55"
+}
